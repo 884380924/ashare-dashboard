@@ -239,14 +239,14 @@ A：不会。所有数据都在本地 `data/` 目录，页面纯静态、离线�
 目标：电脑关机也能每天自动更新，手机打开一个固定网址就能看。
 
 1. 注册 GitHub，新建一个**空仓库**（Public，不要勾选初始化 README）。
-2. 在本项目目录执行（把 URL 换成你自己的仓库）：
-   ```bat
-   git init -b main
-   git add .
-   git commit -m "init"
-   git remote add origin https://github.com/<你的用户名>/ashare-dashboard.git
-   git push -u origin main
-   ```
+2. 把项目推上去（两种方式任选）：
+   - **双击 `push_to_github.bat`**，粘贴第 1 步的仓库地址即可。
+   - 或者手动执行：
+     ```bat
+     git remote add origin https://github.com/<你的用户名>/ashare-dashboard.git
+     git push -u origin main
+     ```
+   > 首次推送会要求登录 GitHub；密码已不支持，需用浏览器登录或用 Personal access token（Settings → Developer settings → Tokens，勾 `repo` 权限）。
 3. 打开仓库 **Settings → Pages**，Source 选 **GitHub Actions**。
 4. 打开仓库 **Actions** 标签，点 `update-dashboard` → **Run workflow** 手动跑一次，确认成功。
 5. 之后每个工作日自动运行两次：
