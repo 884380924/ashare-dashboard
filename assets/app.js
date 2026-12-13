@@ -349,6 +349,11 @@
       '<div class="grid g2" style="margin-top:12px">' +
       '<div class="card"><h3>今日操作计划</h3><div class="m-plan">' + planRows + '</div></div>' +
       '<div class="card"><h3>风险提示</h3><ul class="risks">' + riskRows + '</ul></div></div></section>';
+  } else {
+    morning = '<section id="morning"><div class="sec-head"><h2>早盘策略</h2>' +
+      '<span class="hint">尚未生成</span></div>' +
+      '<div class="card"><p>还没有早盘数据。运行 <code>python collect.py --morning</code>，' +
+      '或等工作日 08:45 的自动任务（云端为 GitHub Actions）生成后再刷新。</p></div></section>';
   }
 
   main.innerHTML = [morning, overview, sentiment, money, sectors, stocks, leaders, newsSec, lhb, watch, advice, history].join('');
