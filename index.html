@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A股情绪复盘</title>
+<style>
+:root{
+  --bg:#080c14; --panel:#0f1626; --panel2:#0b1220; --line:#1d2940;
+  --text:#e6ebf5; --muted:#8fa0bb; --dim:#5f708c;
+  --up:#f04438; --down:#12b76a; --flat:#8fa0bb;
+  --gold:#f5b544; --blue:#5b8def; --purple:#a78bfa;
+  --red-soft:rgba(240,68,56,.12); --green-soft:rgba(18,183,106,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:radial-gradient(1200px 600px at 50% -200px,#12203a 0%,var(--bg) 60%);
+  color:var(--text); font-family:"Inter","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:14px; line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px 60px}
+/* ---------- top ---------- */
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0 18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,#f04438,#f5b544);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#140b05;
+  box-shadow:0 8px 24px rgba(240,68,56,.25)}
+h1{font-size:22px;margin:0;letter-spacing:.5px}
+.sub{color:var(--muted);font-size:12.5px;margin-top:2px}
+.head-right{display:flex;align-items:center;gap:18px}
+.pos-box{text-align:right}
+.pos-box .lab{color:var(--muted);font-size:11.5px}
+.pos-box .val{font-size:20px;font-weight:800;color:var(--gold)}
+.badge{display:inline-block;padding:5px 13px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.5px}
+.stage-冰点{background:rgba(18,183,106,.14);color:#3ddc97;border:1px solid rgba(18,183,106,.3)}
+.stage-修复{background:rgba(91,141,239,.14);color:#8ab0ff;border:1px solid rgba(91,141,239,.3)}
+.stage-发酵{background:rgba(245,181,68,.14);color:#f5c56b;border:1px solid rgba(245,181,68,.3)}
+.stage-高潮{background:rgba(247,144,9,.16);color:#ffab4a;border:1px solid rgba(247,144,9,.35)}
+.stage-过热{background:rgba(240,68,56,.16);color:#ff7b70;border:1px solid rgba(240,68,56,.35)}
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;padding:10px 0;margin-bottom:6px;
+  background:rgba(8,12,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:8px;color:var(--muted);font-size:13px}
+nav a:hover{background:var(--panel);color:var(--text)}
+/* ---------- layout ---------- */
+section{margin-top:26px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.sec-head h2{font-size:16px;margin:0;letter-spacing:.5px}
+.sec-head .hint{color:var(--dim);font-size:12px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g23{grid-template-columns:2fr 1fr}
+.card{background:linear-gradient(180deg,var(--panel) 0%,var(--panel2) 100%);
+  border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(400px 120px at 100% 0%,rgba(91,141,239,.06),transparent 70%)}
+.card h3{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.6px}
+/* ---------- reason & news ---------- */
+.reason-row{padding:9px 0;border-bottom:1px solid var(--line)}
+.reason-row:last-child{border-bottom:0}
+.reason-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.reason-head b{font-size:12px;color:var(--gold);font-weight:700}
+.reason-head .facts{font-size:11.5px;color:var(--muted)}
+.reason-head .stocks{color:var(--dim);font-size:11.5px}
+.sup{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:5px;font-size:11.5px;color:var(--muted)}
+.sup .bd{color:var(--text);font-weight:600}
+.sg{font-size:10.5px;padding:0 6px;border-radius:5px;line-height:1.7;border:1px solid}
+.sg.s1{color:#f97066;border-color:rgba(240,68,56,.35);background:rgba(240,68,56,.1)}
+.sg.s2{color:#f5c56b;border-color:rgba(245,181,68,.35);background:rgba(245,181,68,.1)}
+.sg.s3{color:var(--dim);border-color:var(--line)}
+.logic{margin-top:4px;font-size:11.5px;color:var(--dim);line-height:1.6}
+.logic:before{content:"逻辑 · ";color:var(--gold)}
+.drv{margin-top:4px;font-size:11.5px;color:var(--muted);line-height:1.6;background:rgba(91,141,239,.06);border-left:2px solid rgba(91,141,239,.5);padding:4px 8px;border-radius:0 6px 6px 0}
+.drv b{color:var(--text);font-weight:600}
+.none{margin-top:5px;font-size:11.5px;color:var(--dim)}
+.news-line{display:flex;gap:8px;font-size:12px;line-height:1.65;color:var(--muted);margin-top:5px}
+.news-line .nt{color:var(--dim);flex:none;font-variant-numeric:tabular-nums}
+.news-line a{color:inherit}
+.news-line a:hover{color:var(--text)}
+.nk{flex:none;font-size:10.5px;padding:0 5px;border-radius:5px;border:1px solid var(--line);color:var(--dim);line-height:1.7}
+.nk.k1{color:#f5c56b;border-color:rgba(245,181,68,.35);background:rgba(245,181,68,.1)}
+/* ---------- 早盘策略 ---------- */
+.m-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.m-card{background:linear-gradient(180deg,var(--panel) 0%,var(--panel2) 100%);
+  border:1px solid var(--line);border-radius:14px;padding:13px 16px}
+.m-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.m-head b{font-size:14px;letter-spacing:.3px}
+.m-lvl{font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:999px;border:1px solid}
+.m-lvl.l1{color:#ff8f86;background:rgba(240,68,56,.12);border-color:rgba(240,68,56,.35)}
+.m-lvl.l2{color:#f5c56b;background:rgba(245,181,68,.12);border-color:rgba(245,181,68,.35)}
+.m-lvl.l3{color:var(--dim);border-color:var(--line)}
+.m-stage{font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:0 5px;line-height:1.7}
+.m-stocks{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.m-stock{font-size:11px;padding:2px 8px;border-radius:999px;background:rgba(91,141,239,.1);
+  border:1px solid rgba(91,141,239,.25);color:var(--text)}
+.m-stock i{font-style:normal;color:var(--dim);margin-left:4px}
+.m-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.m-meta b{color:var(--text)}
+.m-plan{display:grid;gap:9px}
+.m-plan .row{font-size:12.5px;line-height:1.65;color:var(--muted)}
+.m-plan .row b{color:var(--gold);margin-right:6px}
+/* ---------- index ---------- */
+.idx .name{color:var(--muted);font-size:12.5px}
+.idx .close{font-size:26px;font-weight:800;letter-spacing:.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.idx .row{display:flex;align-items:baseline;gap:10px;margin-top:2px}
+.idx .pct{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.idx .amt{color:var(--dim);font-size:12px;margin-left:auto}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+/* ---------- gauge ---------- */
+.gauge-wrap{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.gauge{width:150px;height:150px;border-radius:50%;position:relative;flex:none;
+  background:conic-gradient(var(--gc) calc(var(--gs)*1%),#1b2740 0);
+  box-shadow:0 0 40px rgba(240,68,56,.12)}
+.gauge::before{content:"";position:absolute;inset:12px;border-radius:50%;background:#0c1322;border:1px solid #1c2a42}
+.gauge .inner{position:absolute;inset:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+.gauge .score{font-size:36px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.gauge .lab{font-size:11.5px;color:var(--muted);margin-top:6px}
+.gauge-side{flex:1;min-width:220px}
+.gauge-side .stage-line{font-size:19px;font-weight:800;margin-bottom:4px}
+.gauge-side .desc{color:var(--muted);font-size:12.5px}
+.flags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.flag{font-size:11.5px;padding:3px 9px;border-radius:999px;background:var(--red-soft);color:#ff8f86;border:1px solid rgba(240,68,56,.25)}
+/* ---------- metrics ---------- */
+.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}
+.metric{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.metric .k{color:var(--dim);font-size:11.5px}
+.metric .v{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px}
+.metric .s{color:var(--muted);font-size:11px;margin-top:1px}
+/* ---------- money ---------- */
+.money-row{display:flex;align-items:baseline;gap:10px;margin-top:4px}
+.money-row .big{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
+.money-row .chg{font-size:13px;font-weight:700}
+.kv{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed rgba(29,41,64,.8);font-size:13px}
+.kv:last-child{border-bottom:0}
+.kv .k{color:var(--muted)}
+.kv .v{font-weight:700;font-variant-numeric:tabular-nums}
+/* ---------- bars ---------- */
+.bar-list{display:flex;flex-direction:column;gap:9px}
+.bar-row{display:grid;grid-template-columns:92px 1fr 74px;align-items:center;gap:10px;font-size:12.5px}
+.bar-row .nm{color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{height:8px;border-radius:999px;background:#162136;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#f04438,#ff7b70)}
+.bar-fill.green{background:linear-gradient(90deg,#0e9f6e,#3ddc97)}
+.bar-fill.blue{background:linear-gradient(90deg,#3b6fd4,#8ab0ff)}
+.bar-row .val{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+/* ---------- table ---------- */
+.tbl{width:100%;border-collapse:collapse;font-size:12.8px}
+.tbl th{color:var(--dim);font-weight:600;text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl td{padding:8px;border-bottom:1px solid rgba(29,41,64,.55);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl tr:hover td{background:rgba(91,141,239,.05)}
+.tbl .nm{font-weight:600}
+.tbl .code{color:var(--dim);font-size:11px;margin-left:5px}
+.tag{display:inline-block;padding:1px 7px;border-radius:6px;font-size:11px;font-weight:700}
+.tag.strong{background:rgba(240,68,56,.14);color:#ff8f86}
+.tag.weak{background:rgba(18,183,106,.14);color:#3ddc97}
+.tag.mid{background:rgba(245,181,68,.13);color:#f5c56b}
+/* ---------- leaders ---------- */
+.leader-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;align-items:start}
+.board-col h4{margin:0 0 8px;font-size:12.5px;color:var(--muted)}
+.leader{display:flex;justify-content:space-between;gap:8px;padding:9px 11px;border-radius:9px;
+  background:rgba(255,255,255,.025);border:1px solid var(--line);margin-bottom:7px}
+.leader .ln{font-weight:700;font-size:13px}
+.leader .ls{color:var(--dim);font-size:11px;margin-top:1px}
+.leader .lr{text-align:right}
+.leader .lp{font-weight:800;font-size:13px}
+.leader .lseal{color:var(--muted);font-size:11px}
+/* ---------- advice ---------- */
+.advice{display:grid;grid-template-columns:220px 1fr;gap:22px}
+.pos-big{font-size:44px;font-weight:900;color:var(--gold);line-height:1.1;letter-spacing:1px}
+.pos-lab{color:var(--muted);font-size:12px;margin-top:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.chip{padding:5px 11px;border-radius:999px;background:rgba(91,141,239,.12);border:1px solid rgba(91,141,239,.3);
+  color:#a9c2ff;font-size:12.5px;font-weight:600}
+.risks{margin:0;padding-left:18px;color:#ffb4ad}
+.risks li{margin:3px 0;font-size:13px}
+blockquote{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--gold);background:rgba(245,181,68,.06);
+  border-radius:0 10px 10px 0;color:#f3d9a8;font-size:13.5px}
+/* ---------- watchlist ---------- */
+.watch-note{color:var(--dim);font-size:11.5px;margin-top:8px}
+/* ---------- chart ---------- */
+.chart-box{position:relative}
+#histChart{width:100%;display:block}
+.legend{display:flex;gap:16px;color:var(--muted);font-size:11.5px;margin-top:6px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* ---------- footer ---------- */
+footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:11.5px;line-height:1.9}
+.btn{display:inline-block;padding:7px 14px;border-radius:9px;border:1px solid var(--line);background:var(--panel);
+  color:var(--muted);cursor:pointer;font-size:12.5px}
+.btn:hover{color:var(--text);border-color:#2b3c5c}
+.empty{max-width:640px;margin:80px auto;padding:34px;border:1px solid var(--line);border-radius:16px;
+  background:var(--panel);text-align:center;color:var(--muted)}
+.empty h2{color:var(--text);margin-top:0}
+.empty code{background:#0a1120;padding:2px 7px;border-radius:6px;color:#f5c56b}
+@media (max-width:1000px){
+  .g4{grid-template-columns:repeat(2,1fr)} .g3,.g23,.g2{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(3,1fr)}
+  .leader-grid{grid-template-columns:repeat(2,1fr)}
+  .advice{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .wrap{padding:0 12px 40px}
+  .g4{grid-template-columns:1fr} .metrics{grid-template-columns:repeat(2,1fr)}
+  .leader-grid{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:80px 1fr 64px}
+  .top{padding-top:18px}
+  /* 窄屏防溢出：grid 子项默认 min-width:auto 会被内容撑破 */
+  .grid>*, .metrics>*, .leader-grid>*, .advice>*{min-width:0}
+  .card{padding:14px 14px 12px}
+  .idx .row{flex-wrap:wrap;gap:4px 10px}
+  .idx .amt{margin-left:0}
+  .news-line{flex-wrap:wrap;gap:4px 8px}
+  .reason-head .stocks{word-break:break-all}
+  .sec-head{flex-wrap:wrap;gap:6px 12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <div class="logo">A</div>
+      <div>
+        <h1 id="title">A股情绪复盘</h1>
+        <div class="sub" id="subtitle">加载中…</div>
+      </div>
+    </div>
+    <div class="head-right" id="headRight"></div>
+  </div>
+
+  <nav>
+    <a href="#morning">早盘</a>
+    <a href="#overview">概览</a>
+    <a href="#sentiment">情绪</a>
+    <a href="#money">资金</a>
+    <a href="#sectors">板块</a>
+    <a href="#stocks">个股资金</a>
+    <a href="#leaders">龙头梯队</a>
+    <a href="#news">消息面</a>
+    <a href="#lhb">龙虎榜</a>
+    <a href="#watch">自选股</a>
+    <a href="#advice">次日策略</a>
+    <a href="#history">历史趋势</a>
+  </nav>
+
+  <main id="main"></main>
+
+  <footer id="footer"></footer>
+</div>
+
+<script src="data/latest.js"></script>
+<script src="data/morning.js"></script>
+<script src="data/history.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

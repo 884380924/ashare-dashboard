@@ -1,0 +1,63 @@
+name: update-dashboard
+
+on:
+  schedule:
+    # 收盘复盘：UTC 07:40 = 北京时间 15:40
+    - cron: "40 7 * * 1-5"
+    # 早盘策略：UTC 00:45 = 北京时间 08:45
+    - cron: "45 0 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取数据（收盘复盘 / 早盘策略）
+        run: |
+          if [ "${{ github.event.schedule }}" = "45 0 * * 1-5" ]; then
+            echo "== 早盘策略 =="
+            python collect.py --morning
+          else
+            echo "== 收盘复盘 =="
+            python collect.py
+          fi
+
+      - name: 校验产物
+        run: |
+          python -c "import json;d=json.load(open('data/latest.json',encoding='utf-8'));print('latest',d['date'])"
+          test -f data/history.js
+
+      - name: 提交数据与报告
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          git commit -m "data: $(date -u +%F) ${{ github.event.schedule || 'manual' }}" || echo "no changes"
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
