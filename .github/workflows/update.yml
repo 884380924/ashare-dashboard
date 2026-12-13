@@ -6,6 +6,8 @@ on:
     - cron: "40 7 * * 1-5"
     # 早盘策略：UTC 00:45 = 北京时间 08:45
     - cron: "45 0 * * 1-5"
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
