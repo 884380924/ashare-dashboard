@@ -185,5 +185,16 @@ window.ASHARE_HISTORY = [
   "lianban": 6,
   "broken_rate": 41.2,
   "amount": 13515.5
+ },
+ {
+  "date": "2026-12-16",
+  "score": 21.2,
+  "stage": "修复",
+  "limit_up": 32,
+  "limit_down": 25,
+  "max_board": 3,
+  "lianban": 5,
+  "broken_rate": 39.6,
+  "amount": 14017.4
  }
 ];
