@@ -196,5 +196,16 @@
   "lianban": 5,
   "broken_rate": 39.6,
   "amount": 14017.4
+ },
+ {
+  "date": "2026-12-17",
+  "score": 35.8,
+  "stage": "修复",
+  "limit_up": 48,
+  "limit_down": 8,
+  "max_board": 4,
+  "lianban": 8,
+  "broken_rate": 36.0,
+  "amount": 13514.2
  }
 ]
