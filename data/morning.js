@@ -1,20 +1,20 @@
 window.ASHARE_MORNING = {
  "title": "早盘策略",
- "date": "2026-12-17",
- "weekday": "周四",
- "generated_at": "2026-12-16 11:56:18",
- "prev_date": "2026-12-16",
- "window": "2026-12-16 15:00 ~ 2026-12-16 11:56",
+ "date": "2026-12-18",
+ "weekday": "周五",
+ "generated_at": "2026-12-17 06:39:03",
+ "prev_date": "2026-12-17",
+ "window": "2026-12-17 15:00 ~ 2026-12-17 06:39",
  "prev": {
-  "date": "2026-12-16",
-  "score": 24.5,
+  "date": "2026-12-17",
+  "score": 21.2,
   "stage": "修复",
-  "limit_up": 40,
-  "limit_down": 31,
+  "limit_up": 32,
+  "limit_down": 25,
   "max_board": 3,
-  "lianban": 6,
-  "amount": 13515.5,
-  "amount_chg_pct": -9.3,
+  "lianban": 5,
+  "amount": 14017.4,
+  "amount_chg_pct": 3.7,
   "position": "3-5成"
  },
  "themes": [],
@@ -33,7 +33,7 @@ window.ASHARE_MORNING = {
   }
  ],
  "risks": [
-  "上一交易日跌停 31 家，亏钱效应未消，接力需谨慎。",
+  "上一交易日跌停 25 家，亏钱效应未消，接力需谨慎。",
   "早盘依据的是隔夜静态消息，开盘后以竞价与盘口为准，消息兑现即卖点。"
  ],
  "news_count": 0,
