@@ -1,44 +1,44 @@
 {
  "title": "A股情绪复盘",
- "date": "2026-12-29",
- "weekday": "周二",
- "generated_at": "2026-12-29 15:56:47",
+ "date": "2026-12-30",
+ "weekday": "周三",
+ "generated_at": "2026-12-30 15:36:15",
  "indices": [
   {
    "name": "上证指数",
    "code": "000001",
-   "close": 3562.5,
-   "pct": 0.25,
-   "amount": 5281.7,
-   "high": 3568.85,
-   "low": 3547.26
+   "close": 3583.57,
+   "pct": 0.59,
+   "amount": 5710.5,
+   "high": 3591.59,
+   "low": 3552.05
   },
   {
    "name": "深证成指",
    "code": "399001",
-   "close": 10317.81,
-   "pct": 0.42,
-   "amount": 6363.9,
-   "high": 10388.24,
-   "low": 10236.56
+   "close": 10324.18,
+   "pct": 0.06,
+   "amount": 6791.6,
+   "high": 10399.41,
+   "low": 10220.18
   },
   {
    "name": "创业板指",
    "code": "399006",
-   "close": 2199.48,
-   "pct": 0.23,
-   "amount": 2825.8,
-   "high": 2229.39,
-   "low": 2181.91
+   "close": 2195.34,
+   "pct": -0.19,
+   "amount": 2885.2,
+   "high": 2217.32,
+   "low": 2172.84
   },
   {
    "name": "科创50",
    "code": "000688",
-   "close": 1216.62,
-   "pct": 0.38,
-   "amount": 651.0,
-   "high": 1239.21,
-   "low": 1208.17
+   "close": 1217.91,
+   "pct": 0.11,
+   "amount": 631.9,
+   "high": 1232.59,
+   "low": 1194.33
   }
  ],
  "breadth": {
@@ -47,1266 +47,1333 @@
   "flat": 125,
   "stale": true,
   "breadth_date": "2026-12-10",
-  "limit_up": 60,
-  "limit_down": 15,
-  "broken": 15,
-  "broken_rate": 20.0,
-  "max_board": 4,
-  "lianban": 7,
-  "promotion_rate": null,
-  "prev_limit_up": 0
+  "limit_up": 41,
+  "limit_down": 47,
+  "broken": 18,
+  "broken_rate": 30.5,
+  "max_board": 3,
+  "lianban": 8,
+  "promotion_rate": 13.3,
+  "prev_limit_up": 60
  },
  "money": {
-  "total_amount": 11645.6,
-  "amount_chg": 299.5,
-  "amount_chg_pct": 2.6,
-  "margin_balance": 21894.1,
-  "fin_net_buy": -45.11,
-  "margin_date": "2026-12-28"
+  "total_amount": 12502.1,
+  "amount_chg": 856.5,
+  "amount_chg_pct": 7.4,
+  "margin_balance": 21888.4,
+  "fin_net_buy": -8.75,
+  "margin_date": "2026-12-29"
  },
  "sectors": [
   {
    "rank": 1,
-   "name": "软件开发",
-   "pct": 4.14,
-   "inflow": 192.92,
-   "outflow": 179.74,
-   "net": 13.17,
-   "companies": 139,
-   "leader": "永信至诚",
-   "leader_pct": 20.01,
-   "leader_price": 19.07
+   "name": "小金属",
+   "pct": 2.13,
+   "inflow": 77.32,
+   "outflow": 66.15,
+   "net": 11.17,
+   "companies": 30,
+   "leader": "章源钨业",
+   "leader_pct": 10.01,
+   "leader_price": 16.7
   },
   {
    "rank": 2,
-   "name": "计算机设备",
-   "pct": 3.47,
-   "inflow": 104.78,
-   "outflow": 85.75,
-   "net": 19.03,
-   "companies": 83,
-   "leader": "云涌科技",
-   "leader_pct": 20.01,
-   "leader_price": 37.13
+   "name": "港口航运",
+   "pct": 1.82,
+   "inflow": 36.49,
+   "outflow": 32.26,
+   "net": 4.23,
+   "companies": 36,
+   "leader": "海通发展",
+   "leader_pct": 8.5,
+   "leader_price": 10.85
   },
   {
    "rank": 3,
-   "name": "旅游及酒店",
-   "pct": 3.26,
-   "inflow": 22.07,
-   "outflow": 23.12,
-   "net": -1.05,
-   "companies": 35,
-   "leader": "曲江文旅",
-   "leader_pct": 10.09,
-   "leader_price": 6.22
+   "name": "保险",
+   "pct": 1.49,
+   "inflow": 26.83,
+   "outflow": 15.16,
+   "net": 11.66,
+   "companies": 5,
+   "leader": "中国太保",
+   "leader_pct": 2.66,
+   "leader_price": 32.83
   },
   {
    "rank": 4,
-   "name": "IT服务",
-   "pct": 2.87,
-   "inflow": 166.15,
-   "outflow": 148.4,
-   "net": 17.75,
-   "companies": 129,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "name": "电池",
+   "pct": 1.33,
+   "inflow": 201.66,
+   "outflow": 166.09,
+   "net": 35.57,
+   "companies": 107,
+   "leader": "海科新源",
+   "leader_pct": 19.99,
+   "leader_price": 45.32
   },
   {
    "rank": 5,
-   "name": "军工电子",
-   "pct": 2.8,
-   "inflow": 34.18,
-   "outflow": 30.3,
-   "net": 3.88,
-   "companies": 62,
-   "leader": "邦彦技术",
-   "leader_pct": 15.1,
-   "leader_price": 11.74
+   "name": "钢铁",
+   "pct": 1.05,
+   "inflow": 25.42,
+   "outflow": 18.22,
+   "net": 7.2,
+   "companies": 44,
+   "leader": "中南股份",
+   "leader_pct": 10.0,
+   "leader_price": 1.87
   },
   {
    "rank": 6,
-   "name": "通信设备",
-   "pct": 2.62,
-   "inflow": 273.49,
-   "outflow": 250.15,
-   "net": 23.34,
-   "companies": 93,
-   "leader": "菲菱科思",
-   "leader_pct": 15.86,
-   "leader_price": 65.17
+   "name": "银行",
+   "pct": 1.01,
+   "inflow": 164.24,
+   "outflow": 108.44,
+   "net": 55.8,
+   "companies": 84,
+   "leader": "浦发银行",
+   "leader_pct": 3.34,
+   "leader_price": 11.75
   },
   {
    "rank": 7,
-   "name": "医疗服务",
-   "pct": 1.81,
-   "inflow": 50.95,
-   "outflow": 48.85,
-   "net": 2.1,
-   "companies": 56,
-   "leader": "贝瑞基因",
-   "leader_pct": 7.76,
-   "leader_price": 8.33
+   "name": "白酒",
+   "pct": 0.84,
+   "inflow": 66.77,
+   "outflow": 47.38,
+   "net": 19.39,
+   "companies": 19,
+   "leader": "今世缘",
+   "leader_pct": 3.58,
+   "leader_price": 34.1
   },
   {
    "rank": 8,
-   "name": "金属新材料",
-   "pct": 1.8,
-   "inflow": 27.02,
-   "outflow": 24.78,
-   "net": 2.24,
+   "name": "煤炭开采加工",
+   "pct": 0.72,
+   "inflow": 32.07,
+   "outflow": 28.43,
+   "net": 3.64,
    "companies": 34,
-   "leader": "英洛华",
-   "leader_pct": 9.97,
-   "leader_price": 11.69
+   "leader": "晋控煤业",
+   "leader_pct": 5.49,
+   "leader_price": 17.68
   },
   {
    "rank": 9,
-   "name": "通信服务",
-   "pct": 1.72,
-   "inflow": 27.67,
-   "outflow": 27.64,
-   "net": 0.03,
-   "companies": 43,
-   "leader": "铜牛信息",
-   "leader_pct": 4.64,
-   "leader_price": 42.35
+   "name": "影视院线",
+   "pct": 0.49,
+   "inflow": 15.44,
+   "outflow": 16.74,
+   "net": -1.3,
+   "companies": 20,
+   "leader": "ST华谊",
+   "leader_pct": 20.23,
+   "leader_price": 1.07
   },
   {
    "rank": 10,
-   "name": "饮料制造",
-   "pct": 1.67,
-   "inflow": 16.92,
-   "outflow": 14.71,
-   "net": 2.21,
-   "companies": 48,
-   "leader": "一鸣食品",
-   "leader_pct": 10.01,
-   "leader_price": 26.05
+   "name": "贸易",
+   "pct": 0.46,
+   "inflow": 3.71,
+   "outflow": 3.76,
+   "net": -0.05,
+   "companies": 14,
+   "leader": "中成股份",
+   "leader_pct": 10.0,
+   "leader_price": 9.13
   },
   {
    "rank": 11,
    "name": "贵金属",
-   "pct": 1.64,
-   "inflow": 32.84,
-   "outflow": 35.22,
-   "net": -2.37,
+   "pct": 0.36,
+   "inflow": 43.66,
+   "outflow": 32.92,
+   "net": 10.74,
    "companies": 14,
-   "leader": "赤峰黄金",
-   "leader_pct": 4.57,
-   "leader_price": 33.2
+   "leader": "株冶集团",
+   "leader_pct": 3.86,
+   "leader_price": 15.86
   },
   {
    "rank": 12,
-   "name": "通用设备",
-   "pct": 1.6,
-   "inflow": 141.78,
-   "outflow": 139.04,
-   "net": 2.74,
-   "companies": 255,
-   "leader": "开勒股份",
-   "leader_pct": 13.35,
-   "leader_price": 35.75
+   "name": "汽车整车",
+   "pct": 0.2,
+   "inflow": 39.6,
+   "outflow": 29.44,
+   "net": 10.17,
+   "companies": 23,
+   "leader": "比亚迪",
+   "leader_pct": 5.3,
+   "leader_price": 77.93
   }
  ],
  "sectors_net_top": [
   {
-   "rank": 31,
-   "name": "银行",
-   "pct": 0.85,
-   "inflow": 151.86,
-   "outflow": 115.63,
-   "net": 36.22,
-   "companies": 84,
-   "leader": "渝农商行",
-   "leader_pct": 2.78,
-   "leader_price": 7.39
-  },
-  {
    "rank": 6,
-   "name": "通信设备",
-   "pct": 2.62,
-   "inflow": 273.49,
-   "outflow": 250.15,
-   "net": 23.34,
-   "companies": 93,
-   "leader": "菲菱科思",
-   "leader_pct": 15.86,
-   "leader_price": 65.17
-  },
-  {
-   "rank": 2,
-   "name": "计算机设备",
-   "pct": 3.47,
-   "inflow": 104.78,
-   "outflow": 85.75,
-   "net": 19.03,
-   "companies": 83,
-   "leader": "云涌科技",
-   "leader_pct": 20.01,
-   "leader_price": 37.13
+   "name": "银行",
+   "pct": 1.01,
+   "inflow": 164.24,
+   "outflow": 108.44,
+   "net": 55.8,
+   "companies": 84,
+   "leader": "浦发银行",
+   "leader_pct": 3.34,
+   "leader_price": 11.75
   },
   {
    "rank": 4,
-   "name": "IT服务",
-   "pct": 2.87,
-   "inflow": 166.15,
-   "outflow": 148.4,
-   "net": 17.75,
-   "companies": 129,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "name": "电池",
+   "pct": 1.33,
+   "inflow": 201.66,
+   "outflow": 166.09,
+   "net": 35.57,
+   "companies": 107,
+   "leader": "海科新源",
+   "leader_pct": 19.99,
+   "leader_price": 45.32
   },
   {
-   "rank": 18,
-   "name": "汽车零部件",
-   "pct": 1.23,
-   "inflow": 146.07,
-   "outflow": 128.84,
-   "net": 17.23,
-   "companies": 278,
-   "leader": "星源卓镁",
-   "leader_pct": 12.51,
-   "leader_price": 52.99
+   "rank": 7,
+   "name": "白酒",
+   "pct": 0.84,
+   "inflow": 66.77,
+   "outflow": 47.38,
+   "net": 19.39,
+   "companies": 19,
+   "leader": "今世缘",
+   "leader_pct": 3.58,
+   "leader_price": 34.1
   },
   {
-   "rank": 16,
-   "name": "元件",
-   "pct": 1.27,
-   "inflow": 123.43,
-   "outflow": 109.33,
-   "net": 14.1,
-   "companies": 63,
-   "leader": "东山精密",
-   "leader_pct": 4.23,
-   "leader_price": 67.09
+   "rank": 3,
+   "name": "保险",
+   "pct": 1.49,
+   "inflow": 26.83,
+   "outflow": 15.16,
+   "net": 11.66,
+   "companies": 5,
+   "leader": "中国太保",
+   "leader_pct": 2.66,
+   "leader_price": 32.83
   },
   {
    "rank": 1,
-   "name": "软件开发",
-   "pct": 4.14,
-   "inflow": 192.92,
-   "outflow": 179.74,
-   "net": 13.17,
-   "companies": 139,
-   "leader": "永信至诚",
-   "leader_pct": 20.01,
-   "leader_price": 19.07
+   "name": "小金属",
+   "pct": 2.13,
+   "inflow": 77.32,
+   "outflow": 66.15,
+   "net": 11.17,
+   "companies": 30,
+   "leader": "章源钨业",
+   "leader_pct": 10.01,
+   "leader_price": 16.7
   },
   {
-   "rank": 40,
-   "name": "白酒",
-   "pct": 0.68,
-   "inflow": 35.95,
-   "outflow": 28.37,
-   "net": 7.58,
-   "companies": 19,
-   "leader": "皇台酒业",
-   "leader_pct": 3.99,
-   "leader_price": 14.61
+   "rank": 11,
+   "name": "贵金属",
+   "pct": 0.36,
+   "inflow": 43.66,
+   "outflow": 32.92,
+   "net": 10.74,
+   "companies": 14,
+   "leader": "株冶集团",
+   "leader_pct": 3.86,
+   "leader_price": 15.86
+  },
+  {
+   "rank": 12,
+   "name": "汽车整车",
+   "pct": 0.2,
+   "inflow": 39.6,
+   "outflow": 29.44,
+   "net": 10.17,
+   "companies": 23,
+   "leader": "比亚迪",
+   "leader_pct": 5.3,
+   "leader_price": 77.93
+  },
+  {
+   "rank": 37,
+   "name": "建筑装饰",
+   "pct": -1.19,
+   "inflow": 59.15,
+   "outflow": 50.81,
+   "net": 8.34,
+   "companies": 144,
+   "leader": "ST龙元",
+   "leader_pct": 10.48,
+   "leader_price": 1.16
   }
  ],
  "sectors_net_bottom": [
   {
-   "rank": 11,
-   "name": "贵金属",
-   "pct": 1.64,
-   "inflow": 32.84,
-   "outflow": 35.22,
-   "net": -2.37,
-   "companies": 14,
-   "leader": "赤峰黄金",
-   "leader_pct": 4.57,
-   "leader_price": 33.2
+   "rank": 45,
+   "name": "软件开发",
+   "pct": -1.6,
+   "inflow": 192.52,
+   "outflow": 221.15,
+   "net": -28.63,
+   "companies": 139,
+   "leader": "启明星辰",
+   "leader_pct": 10.02,
+   "leader_price": 21.3
   },
   {
-   "rank": 20,
-   "name": "电机",
-   "pct": 1.08,
-   "inflow": 10.68,
-   "outflow": 12.5,
-   "net": -1.82,
-   "companies": 26,
-   "leader": "华新精科",
-   "leader_pct": 10.0,
-   "leader_price": 30.92
+   "rank": 18,
+   "name": "证券",
+   "pct": -0.12,
+   "inflow": 56.3,
+   "outflow": 68.77,
+   "net": -12.46,
+   "companies": 48,
+   "leader": "华鑫股份",
+   "leader_pct": 1.27,
+   "leader_price": 11.13
   },
   {
-   "rank": 25,
+   "rank": 44,
+   "name": "房地产",
+   "pct": -1.56,
+   "inflow": 31.97,
+   "outflow": 42.71,
+   "net": -10.73,
+   "companies": 88,
+   "leader": "金融街",
+   "leader_pct": 10.12,
+   "leader_price": 1.85
+  },
+  {
+   "rank": 41,
    "name": "文化传媒",
-   "pct": 1.0,
-   "inflow": 35.59,
-   "outflow": 37.37,
-   "net": -1.78,
+   "pct": -1.36,
+   "inflow": 39.52,
+   "outflow": 45.43,
+   "net": -5.91,
    "companies": 85,
-   "leader": "中国科传",
-   "leader_pct": 9.99,
-   "leader_price": 18.38
+   "leader": "中文传媒",
+   "leader_pct": 3.34,
+   "leader_price": 6.19
   },
   {
-   "rank": 39,
-   "name": "塑料制品",
-   "pct": 0.72,
-   "inflow": 24.89,
-   "outflow": 26.38,
-   "net": -1.48,
-   "companies": 77,
-   "leader": "同大股份",
-   "leader_pct": 10.18,
-   "leader_price": 26.52
-  },
-  {
-   "rank": 3,
-   "name": "旅游及酒店",
-   "pct": 3.26,
-   "inflow": 22.07,
-   "outflow": 23.12,
-   "net": -1.05,
-   "companies": 35,
-   "leader": "曲江文旅",
-   "leader_pct": 10.09,
-   "leader_price": 6.22
+   "rank": 49,
+   "name": "食品加工制造",
+   "pct": -1.74,
+   "inflow": 14.46,
+   "outflow": 20.16,
+   "net": -5.7,
+   "companies": 66,
+   "leader": "光明肉业",
+   "leader_pct": 1.9,
+   "leader_price": 5.37
   }
  ],
  "concepts": [
   {
    "rank": 1,
-   "name": "电子身份证",
-   "pct": 5.03,
-   "inflow": 76.22,
-   "outflow": 73.13,
-   "net": 3.09,
-   "companies": 39,
-   "leader": "ST科蓝",
-   "leader_pct": 19.66,
-   "leader_price": 3.53
+   "name": "同花顺中特估100",
+   "pct": 1.7,
+   "inflow": 336.24,
+   "outflow": 237.23,
+   "net": 99.01,
+   "companies": 100,
+   "leader": "中国一重",
+   "leader_pct": 9.96,
+   "leader_price": 2.87
   },
   {
    "rank": 2,
-   "name": "网络安全",
-   "pct": 4.86,
-   "inflow": 430.69,
-   "outflow": 377.76,
-   "net": 52.93,
-   "companies": 195,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "name": "中字头股票",
+   "pct": 1.69,
+   "inflow": 210.59,
+   "outflow": 167.51,
+   "net": 43.08,
+   "companies": 134,
+   "leader": "中铁装配",
+   "leader_pct": 19.95,
+   "leader_price": 9.08
   },
   {
    "rank": 3,
-   "name": "数字水印",
-   "pct": 4.75,
-   "inflow": 67.92,
-   "outflow": 59.79,
-   "net": 8.13,
-   "companies": 28,
-   "leader": "绿盟科技",
-   "leader_pct": 13.96,
-   "leader_price": 17.79
+   "name": "证金持股",
+   "pct": 1.63,
+   "inflow": 160.53,
+   "outflow": 101.44,
+   "net": 59.09,
+   "companies": 33,
+   "leader": "中煤能源",
+   "leader_pct": 4.62,
+   "leader_price": 14.72
   },
   {
    "rank": 4,
-   "name": "数字货币",
-   "pct": 4.46,
-   "inflow": 212.14,
-   "outflow": 196.52,
-   "net": 15.62,
-   "companies": 92,
-   "leader": "盛邦安全",
-   "leader_pct": 20.0,
-   "leader_price": 36.84
+   "name": "同花顺漂亮100",
+   "pct": 1.0,
+   "inflow": 562.61,
+   "outflow": 450.38,
+   "net": 112.22,
+   "companies": 100,
+   "leader": "恩捷股份",
+   "leader_pct": 10.01,
+   "leader_price": 43.29
   },
   {
    "rank": 5,
-   "name": "华为欧拉",
-   "pct": 4.37,
-   "inflow": 76.47,
-   "outflow": 73.34,
-   "net": 3.13,
-   "companies": 47,
-   "leader": "奇安信",
-   "leader_pct": 20.0,
-   "leader_price": 37.62
+   "name": "高股息精选",
+   "pct": 0.77,
+   "inflow": 377.71,
+   "outflow": 264.49,
+   "net": 113.22,
+   "companies": 285,
+   "leader": "招商轮船",
+   "leader_pct": 7.02,
+   "leader_price": 17.07
   },
   {
    "rank": 6,
-   "name": "数据安全",
-   "pct": 4.32,
-   "inflow": 403.89,
-   "outflow": 359.98,
-   "net": 43.91,
-   "companies": 176,
-   "leader": "永信至诚",
-   "leader_pct": 20.01,
-   "leader_price": 19.07
+   "name": "同花顺出海50",
+   "pct": 0.63,
+   "inflow": 280.15,
+   "outflow": 222.99,
+   "net": 57.16,
+   "companies": 50,
+   "leader": "比亚迪",
+   "leader_pct": 5.3,
+   "leader_price": 77.93
   },
   {
    "rank": 7,
-   "name": "财税数字化",
-   "pct": 4.17,
-   "inflow": 121.36,
-   "outflow": 108.74,
-   "net": 12.62,
-   "companies": 66,
-   "leader": "永信至诚",
-   "leader_pct": 20.01,
-   "leader_price": 19.07
+   "name": "金属钴",
+   "pct": 0.61,
+   "inflow": 81.08,
+   "outflow": 62.95,
+   "net": 18.13,
+   "companies": 32,
+   "leader": "当升科技",
+   "leader_pct": 8.9,
+   "leader_price": 35.59
   },
   {
    "rank": 8,
-   "name": "国产操作系统",
-   "pct": 4.1,
-   "inflow": 217.38,
-   "outflow": 180.5,
-   "net": 36.88,
-   "companies": 134,
-   "leader": "盛邦安全",
-   "leader_pct": 20.0,
-   "leader_price": 36.84
+   "name": "央企国企改革",
+   "pct": 0.53,
+   "inflow": 401.65,
+   "outflow": 352.04,
+   "net": 49.61,
+   "companies": 784,
+   "leader": "中铁装配",
+   "leader_pct": 19.95,
+   "leader_price": 9.08
   },
   {
    "rank": 9,
-   "name": "华为鲲鹏",
-   "pct": 4.01,
-   "inflow": 298.38,
-   "outflow": 278.69,
-   "net": 19.69,
-   "companies": 181,
-   "leader": "永信至诚",
-   "leader_pct": 20.01,
-   "leader_price": 19.07
+   "name": "石墨电极",
+   "pct": 0.45,
+   "inflow": 18.11,
+   "outflow": 15.94,
+   "net": 2.17,
+   "companies": 26,
+   "leader": "滨海能源",
+   "leader_pct": 10.04,
+   "leader_price": 11.4
   },
   {
    "rank": 10,
-   "name": "信创",
-   "pct": 3.89,
-   "inflow": 490.85,
-   "outflow": 444.82,
-   "net": 46.03,
-   "companies": 303,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "name": "大豆",
+   "pct": 0.43,
+   "inflow": 4.68,
+   "outflow": 4.29,
+   "net": 0.39,
+   "companies": 15,
+   "leader": "北大荒",
+   "leader_pct": 4.7,
+   "leader_price": 14.7
   },
   {
    "rank": 11,
-   "name": "华为昇腾",
-   "pct": 3.82,
-   "inflow": 152.67,
-   "outflow": 140.98,
-   "net": 11.69,
-   "companies": 117,
-   "leader": "奇安信",
-   "leader_pct": 20.0,
-   "leader_price": 37.62
+   "name": "特钢概念",
+   "pct": 0.38,
+   "inflow": 28.79,
+   "outflow": 22.83,
+   "net": 5.96,
+   "companies": 43,
+   "leader": "中南股份",
+   "leader_pct": 10.0,
+   "leader_price": 1.87
   },
   {
    "rank": 12,
-   "name": "量子科技",
-   "pct": 3.82,
-   "inflow": 287.92,
-   "outflow": 270.53,
-   "net": 17.39,
-   "companies": 120,
-   "leader": "奇安信",
-   "leader_pct": 20.0,
-   "leader_price": 37.62
+   "name": "航运概念",
+   "pct": 0.36,
+   "inflow": 73.47,
+   "outflow": 62.78,
+   "net": 10.69,
+   "companies": 87,
+   "leader": "海通发展",
+   "leader_pct": 8.5,
+   "leader_price": 10.85
   }
  ],
  "concepts_net_top": [
   {
-   "rank": 2,
-   "name": "网络安全",
-   "pct": 4.86,
-   "inflow": 430.69,
-   "outflow": 377.76,
-   "net": 52.93,
-   "companies": 195,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "rank": 5,
+   "name": "高股息精选",
+   "pct": 0.77,
+   "inflow": 377.71,
+   "outflow": 264.49,
+   "net": 113.22,
+   "companies": 285,
+   "leader": "招商轮船",
+   "leader_pct": 7.02,
+   "leader_price": 17.07
   },
   {
-   "rank": 44,
-   "name": "智慧城市",
-   "pct": 2.29,
-   "inflow": 378.67,
-   "outflow": 332.09,
-   "net": 46.58,
-   "companies": 416,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "rank": 4,
+   "name": "同花顺漂亮100",
+   "pct": 1.0,
+   "inflow": 562.61,
+   "outflow": 450.38,
+   "net": 112.22,
+   "companies": 100,
+   "leader": "恩捷股份",
+   "leader_pct": 10.01,
+   "leader_price": 43.29
   },
   {
-   "rank": 10,
-   "name": "信创",
-   "pct": 3.89,
-   "inflow": 490.85,
-   "outflow": 444.82,
-   "net": 46.03,
-   "companies": 303,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "rank": 1,
+   "name": "同花顺中特估100",
+   "pct": 1.7,
+   "inflow": 336.24,
+   "outflow": 237.23,
+   "net": 99.01,
+   "companies": 100,
+   "leader": "中国一重",
+   "leader_pct": 9.96,
+   "leader_price": 2.87
+  },
+  {
+   "rank": 3,
+   "name": "证金持股",
+   "pct": 1.63,
+   "inflow": 160.53,
+   "outflow": 101.44,
+   "net": 59.09,
+   "companies": 33,
+   "leader": "中煤能源",
+   "leader_pct": 4.62,
+   "leader_price": 14.72
   },
   {
    "rank": 6,
-   "name": "数据安全",
-   "pct": 4.32,
-   "inflow": 403.89,
-   "outflow": 359.98,
-   "net": 43.91,
-   "companies": 176,
-   "leader": "永信至诚",
-   "leader_pct": 20.01,
-   "leader_price": 19.07
-  },
-  {
-   "rank": 47,
-   "name": "AI智能体",
-   "pct": 2.22,
-   "inflow": 496.5,
-   "outflow": 457.14,
-   "net": 39.36,
-   "companies": 478,
-   "leader": "普联软件",
-   "leader_pct": 20.0,
-   "leader_price": 11.58
-  },
-  {
-   "rank": 38,
-   "name": "车联网(车路协同)",
-   "pct": 2.37,
-   "inflow": 347.44,
-   "outflow": 308.4,
-   "net": 39.04,
-   "companies": 292,
-   "leader": "云涌科技",
-   "leader_pct": 20.01,
-   "leader_price": 37.13
-  },
-  {
-   "rank": 50,
-   "name": "AI应用",
-   "pct": 2.12,
-   "inflow": 514.11,
-   "outflow": 475.77,
-   "net": 38.33,
-   "companies": 558,
-   "leader": "志晟信息",
-   "leader_pct": 23.09,
-   "leader_price": 14.82
+   "name": "同花顺出海50",
+   "pct": 0.63,
+   "inflow": 280.15,
+   "outflow": 222.99,
+   "net": 57.16,
+   "companies": 50,
+   "leader": "比亚迪",
+   "leader_pct": 5.3,
+   "leader_price": 77.93
   },
   {
    "rank": 8,
-   "name": "国产操作系统",
-   "pct": 4.1,
-   "inflow": 217.38,
-   "outflow": 180.5,
-   "net": 36.88,
+   "name": "央企国企改革",
+   "pct": 0.53,
+   "inflow": 401.65,
+   "outflow": 352.04,
+   "net": 49.61,
+   "companies": 784,
+   "leader": "中铁装配",
+   "leader_pct": 19.95,
+   "leader_price": 9.08
+  },
+  {
+   "rank": 46,
+   "name": "国企改革",
+   "pct": -0.46,
+   "inflow": 1132.28,
+   "outflow": 1088.58,
+   "net": 43.7,
+   "companies": 2938,
+   "leader": "中铁装配",
+   "leader_pct": 19.95,
+   "leader_price": 9.08
+  },
+  {
+   "rank": 2,
+   "name": "中字头股票",
+   "pct": 1.69,
+   "inflow": 210.59,
+   "outflow": 167.51,
+   "net": 43.08,
    "companies": 134,
-   "leader": "盛邦安全",
-   "leader_pct": 20.0,
-   "leader_price": 36.84
+   "leader": "中铁装配",
+   "leader_pct": 19.95,
+   "leader_price": 9.08
   }
  ],
  "stock_flows": [
   {
-   "rank": 15,
-   "code": "300369",
-   "name": "绿盟科技",
-   "price": 17.7,
-   "pct": 13.39,
-   "turnover": 19.19,
-   "inflow": 14.52,
-   "outflow": 12.22,
-   "net": 2.31,
-   "amount": 26.74,
+   "rank": 11,
+   "code": "300674",
+   "name": "宇信科技",
+   "price": 22.85,
+   "pct": 10.65,
+   "turnover": 25.57,
+   "inflow": 20.88,
+   "outflow": 18.08,
+   "net": 2.8,
+   "amount": 39.28,
    "mktcap": null
   },
   {
-   "rank": 17,
-   "code": "301165",
-   "name": "锐捷网络",
-   "price": 75.04,
-   "pct": 12.2,
-   "turnover": 1.75,
-   "inflow": 8.09,
-   "outflow": 6.19,
-   "net": 1.9,
-   "amount": 14.29,
+   "rank": 43,
+   "code": "603906",
+   "name": "龙蟠科技",
+   "price": 17.05,
+   "pct": 10.0,
+   "turnover": 17.98,
+   "inflow": 10.04,
+   "outflow": 8.86,
+   "net": 1.18,
+   "amount": 18.9,
    "mktcap": null
   },
   {
-   "rank": 18,
-   "code": "300258",
-   "name": "精锻科技",
-   "price": 13.7,
-   "pct": 11.84,
-   "turnover": 15.82,
-   "inflow": 6.94,
-   "outflow": 5.28,
-   "net": 1.66,
-   "amount": 12.22,
+   "rank": 10,
+   "code": "688353",
+   "name": "华盛锂电",
+   "price": 64.58,
+   "pct": 11.94,
+   "turnover": 6.72,
+   "inflow": 3.79,
+   "outflow": 2.82,
+   "net": 0.9767,
+   "amount": 6.61,
    "mktcap": null
   },
   {
-   "rank": 20,
-   "code": "301398",
-   "name": "星源卓镁",
-   "price": 52.51,
-   "pct": 11.49,
-   "turnover": 9.1,
-   "inflow": 3.26,
-   "outflow": 1.78,
-   "net": 1.48,
-   "amount": 5.04,
+   "rank": 45,
+   "code": "000688",
+   "name": "国城矿业",
+   "price": 19.7,
+   "pct": 9.99,
+   "turnover": 3.14,
+   "inflow": 3.95,
+   "outflow": 3.07,
+   "net": 0.8807,
+   "amount": 7.02,
+   "mktcap": null
+  },
+  {
+   "rank": 8,
+   "code": "300340",
+   "name": "科恒股份",
+   "price": 9.7,
+   "pct": 12.79,
+   "turnover": 23.65,
+   "inflow": 3.28,
+   "outflow": 2.72,
+   "net": 0.5641,
+   "amount": 6.0,
+   "mktcap": 0.7903
+  },
+  {
+   "rank": 9,
+   "code": "300606",
+   "name": "金太阳",
+   "price": 30.62,
+   "pct": 12.16,
+   "turnover": 12.57,
+   "inflow": 2.46,
+   "outflow": 1.98,
+   "net": 0.4839,
+   "amount": 4.44,
+   "mktcap": 0.7043
+  },
+  {
+   "rank": 1,
+   "code": "300027",
+   "name": "ST华谊",
+   "price": 1.07,
+   "pct": 20.22,
+   "turnover": 6.6,
+   "inflow": 1.13,
+   "outflow": 0.6602,
+   "net": 0.4684,
+   "amount": 1.79,
+   "mktcap": 0.6761
+  },
+  {
+   "rank": 13,
+   "code": "600187",
+   "name": "*ST国中",
+   "price": 0.74,
+   "pct": 10.45,
+   "turnover": 6.13,
+   "inflow": 0.5176,
+   "outflow": 0.1241,
+   "net": 0.3935,
+   "amount": 0.6417,
+   "mktcap": 0.3442
+  },
+  {
+   "rank": 35,
+   "code": "603026",
+   "name": "石大胜华",
+   "price": 48.35,
+   "pct": 10.01,
+   "turnover": 9.4,
+   "inflow": 5.24,
+   "outflow": 4.86,
+   "net": 0.3709,
+   "amount": 10.1,
    "mktcap": null
   },
   {
    "rank": 44,
-   "code": "000888",
-   "name": "峨眉山A",
-   "price": 23.38,
-   "pct": 10.02,
-   "turnover": 24.43,
-   "inflow": 14.94,
-   "outflow": 13.83,
-   "net": 1.11,
-   "amount": 28.77,
-   "mktcap": null
-  },
-  {
-   "rank": 32,
-   "code": "600271",
-   "name": "航天信息",
-   "price": 7.66,
-   "pct": 10.06,
-   "turnover": 4.11,
-   "inflow": 3.3,
-   "outflow": 2.34,
-   "net": 0.9607,
-   "amount": 5.63,
-   "mktcap": null
-  },
-  {
-   "rank": 48,
-   "code": "605179",
-   "name": "一鸣食品",
-   "price": 26.05,
-   "pct": 10.01,
-   "turnover": 8.36,
-   "inflow": 4.58,
-   "outflow": 3.74,
-   "net": 0.839,
-   "amount": 8.33,
-   "mktcap": null
-  },
-  {
-   "rank": 16,
-   "code": "688433",
-   "name": "华曙高科",
-   "price": 74.7,
-   "pct": 12.26,
-   "turnover": 3.01,
-   "inflow": 4.86,
-   "outflow": 4.09,
-   "net": 0.7764,
-   "amount": 8.95,
-   "mktcap": null
-  },
-  {
-   "rank": 21,
-   "code": "300250",
-   "name": "初灵信息",
-   "price": 14.58,
-   "pct": 11.04,
-   "turnover": 14.46,
-   "inflow": 1.98,
-   "outflow": 1.3,
-   "net": 0.6775,
-   "amount": 3.28,
-   "mktcap": 0.43
-  },
-  {
-   "rank": 14,
-   "code": "300386",
-   "name": "飞天诚信",
-   "price": 16.09,
-   "pct": 14.85,
-   "turnover": 34.47,
-   "inflow": 7.28,
-   "outflow": 6.69,
-   "net": 0.5878,
-   "amount": 13.97,
-   "mktcap": null
+   "code": "001257",
+   "name": "盛龙股份",
+   "price": 18.93,
+   "pct": 9.99,
+   "turnover": 16.21,
+   "inflow": 2.38,
+   "outflow": 2.08,
+   "net": 0.304,
+   "amount": 4.46,
+   "mktcap": 0.9078
   }
  ],
  "leaders": [
   {
-   "code": "002212",
-   "name": "天融信",
-   "board": 4,
-   "pct": 9.98,
-   "price": 10.25,
-   "sector": "软件开发",
-   "seal": 3.48,
-   "broken_times": 0,
-   "first_time": "01:37",
-   "reason": "后量子密码+网络安全+AI安全",
-   "days": "10天6板",
-   "info": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月26日股票交易异常波动公告，公司注意到近期后量子密码相关报道引发市场大量关注和讨论，公司在密码安全领域已布局量子通信应用、后量子密码的研究和导入两"
-  },
-  {
-   "code": "003016",
-   "name": "欣贺股份",
-   "board": 2,
-   "pct": 10.02,
-   "price": 6.92,
-   "sector": "服装家纺",
-   "seal": 2.43,
-   "broken_times": 0,
-   "first_time": "01:30",
-   "reason": "高端女装+政府补助+业绩增长",
-   "days": "2天2板",
-   "info": "1、据2026年12月26日公告，全资子公司上海欣贺杰鸿商贸有限公司收到与收益相关的政府补助340万元，预计增加2026年度利润总额340万元。 2、据2026年10月28日三季报，前三季度营收10.79亿元，同比增长2.23%；归母净利润4348.45万元，同比增长319.05%。 3、据2025年4月28日年报，公司专注高端女装市场，拥有JORYA、ΛNMΛNI恩曼琳、CAROLINE等五大自"
-  },
-  {
-   "code": "002491",
-   "name": "通鼎互联",
-   "board": 2,
-   "pct": 9.99,
-   "price": 13.54,
-   "sector": "通信设备",
-   "seal": 1.22,
-   "broken_times": 0,
-   "first_time": "01:55",
-   "reason": "光纤光缆+网络安全+零碳工厂",
-   "days": "2天2板",
-   "info": "行业原因： 据上证报，近日有消息显示，因物料紧缺，有厂商光模块价格上涨，800G光模块涨价10%，1.6T产品涨价25%至30%。多家光模块厂商人士确认800G现货产品确实在涨价，展望2027年，随着国内需求增长提速，800G产品价格处于上涨趋势中。 公司原因： 1、据2025年年度报告，公司主营业务为光电通信业务、网络安全业务，网安板块提供网络可视化、高性能DPI、分流器、IDC/ISP信息安全"
-  },
-  {
-   "code": "002520",
-   "name": "日发精机",
-   "board": 2,
-   "pct": 9.96,
-   "price": 8.72,
-   "sector": "通用设备",
-   "seal": 0.64,
-   "broken_times": 0,
-   "first_time": "01:50",
-   "reason": "人形机器人+工业母机+数控螺纹磨床+轴承装备",
-   "days": "2天2板",
-   "info": "行业原因： 1、据上海证券报报道，近半年来人形机器人和AI需求快速增长，包括谐波减速器在内的自动化供应链货期和价格较为紧张，谐波减速器已涨价。 2、开源证券12月27日研报指出，高端谐波减速器产能持续趋紧，新签订单价格普遍上调约两成。 公司原因： 1、据2026年12月25日投资者关系活动记录表，公司数控螺纹磨床可用于人形机器人丝杆、螺母精密加工，已与贝斯特、五洲新春、三联锻造、领益智造等客户签署"
-  },
-  {
-   "code": "603169",
-   "name": "兰石重装",
-   "board": 2,
-   "pct": 10.03,
-   "price": 6.91,
-   "sector": "专用设备",
-   "seal": 0.5,
-   "broken_times": 7,
-   "first_time": "01:30",
-   "reason": "核氢储+压缩空气储能+机器人+甘肃国资",
-   "days": "2天2板",
-   "info": "1、据2026年12月25日官微，公司承担中电建肥城2×300兆瓦盐穴压缩空气储能电站储热水罐及附属设备总承包任务，1号机组整组启动一次成功，关键参数优于设计值，机组已具备并网条件。 2、据2026年12月26日公告，公司董事会审议通过《关于公司“十五五”发展规划的议案》，规划深耕核能装备、发力氢氨醇装备、推动储能核心装备产业化，并开发重载高精度工业机器人；据2026年11月18日投资者关系活动记"
-  },
-  {
-   "code": "000837",
-   "name": "秦川机床",
-   "board": 2,
-   "pct": 9.99,
-   "price": 16.08,
-   "sector": "通用设备",
-   "seal": 0.42,
-   "broken_times": 22,
-   "first_time": "02:50",
-   "reason": "机器人零部件加工设备+RV减速器+机床",
-   "days": "4天3板",
-   "info": "行业原因： 1、据上海证券报报道，近半年来人形机器人和AI需求快速增长，包括谐波减速器在内的自动化供应链货期和价格较为紧张，谐波减速器已涨价。 2、开源证券12月27日研报指出，高端谐波减速器产能持续趋紧，新签订单价格普遍上调约两成。 公司原因： 1、据2026年12月29日公告，公司2027年度计划实施投资项目15项，年度投资总额60,472.02万元，其中股权投资项目3项，包括收购宝鸡忠诚机床"
-  },
-  {
    "code": "600665",
    "name": "天地源",
-   "board": 2,
-   "pct": 9.84,
-   "price": 2.79,
+   "board": 3,
+   "pct": 10.04,
+   "price": 3.07,
    "sector": "房地产开",
-   "seal": 0.14,
+   "seal": 0.32,
    "broken_times": 0,
-   "first_time": "02:03",
+   "first_time": "01:25",
    "reason": "地产剥离+重大资产重组+物业收购",
+   "days": "3天3板",
+   "info": "1、据2026年12月26日公告，公司拟将持有的全部房地产开发业务相关资产及负债转让予实控人高科集团或其指定关联方，交易构成关联交易，预计构成重大资产重组，拟现金支付、不涉及发行股份，交易完成后拟以物业管理业务为持续经营基础。 2、据2026年12月8日公告，公司拟以26025.59万元收购高科集团持有的高科物业100%股权，相关议案将提交12月30日临时股东会审议。 3、据2026年12月18日"
+  },
+  {
+   "code": "002912",
+   "name": "中新赛克",
+   "board": 2,
+   "pct": 10.02,
+   "price": 28.44,
+   "sector": "计算机设",
+   "seal": 2.97,
+   "broken_times": 0,
+   "first_time": "01:25",
+   "reason": "AI安全+网络安全+深圳国资",
+   "days": "2天2板",
+   "info": "1、据2026年12月30日股票交易异常波动公告，公司围绕“AI赋能安全”与“AI应用安全”构建以小赛安全智脑、星河AI安全管家和AI治理网关为核心的产品矩阵，已在多个行业落地；该类产品收入占整体营收比例预计不超过2%。 2、据2026年3月18日年度报告，公司数据与网络安全产品深度融合GenAI技术，迭代优化小赛安全智脑。 3、据2026年3月23日投资者关系管理信息，公司为深圳市国有控股企业，"
+  },
+  {
+   "code": "000590",
+   "name": "古汉医药",
+   "board": 2,
+   "pct": 9.95,
+   "price": 8.07,
+   "sector": "中药Ⅱ",
+   "seal": 2.76,
+   "broken_times": 0,
+   "first_time": "01:30",
+   "reason": "药品库存处置+关联交易+中药",
+   "days": "2天2板"
+  },
+  {
+   "code": "300779",
+   "name": "惠城环保",
+   "board": 2,
+   "pct": 20.01,
+   "price": 32.39,
+   "sector": "环境治理",
+   "seal": 2.49,
+   "broken_times": 1,
+   "first_time": "01:30",
+   "reason": "废塑料化学循环+电除尘试验+股份回购",
    "days": "2天2板"
   },
   {
    "code": "002439",
    "name": "启明星辰",
-   "board": 1,
-   "pct": 10.0,
-   "price": 19.36,
+   "board": 2,
+   "pct": 10.02,
+   "price": 21.3,
    "sector": "软件开发",
-   "seal": 2.51,
-   "broken_times": 0,
-   "first_time": "01:32",
-   "reason": "AI安全+数据安全+中国移动协同",
-   "days": "3天2板",
-   "info": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月2日官微，公司E-AIDR通过中国信通院首批智能体行为安全护栏能力评估，获评最高等级卓越级；据2026年11月30日互动易，公司已形成大模型应用防"
+   "seal": 1.16,
+   "broken_times": 7,
+   "first_time": "01:48",
+   "reason": "AI安全+网络安全+中国移动协同",
+   "days": "4天3板",
+   "info": "1、据2026年12月29日官微，公司MAVAS上线智能体安全风险评估能力，覆盖智能体上线前安全准入体检与上线后常态化运行评估，贯穿输入、推理规划、记忆存储、工具调用、执行输出全业务链路。 2、据2026年12月29日公告，公司注意到近期媒体报道人工智能工具被用于网络攻击，网络安全相关板块关注度提升；公司围绕“AI赋能安全”与“AI应用及智能体安全”两条主线开展产品布局和场景化落地，部分产品已在运"
   },
   {
-   "code": "300779",
-   "name": "惠城环保",
-   "board": 1,
-   "pct": 20.01,
-   "price": 26.99,
-   "sector": "环境治理",
-   "seal": 2.19,
+   "code": "003029",
+   "name": "吉大正元",
+   "board": 2,
+   "pct": 10.02,
+   "price": 28.56,
+   "sector": "软件开发",
+   "seal": 0.9,
    "broken_times": 0,
-   "first_time": "01:44",
-   "reason": "废塑料化学循环+电除尘试验+股份回购",
+   "first_time": "01:30",
+   "reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+   "days": "2天2板",
+   "info": "1、据2026年8月26日半年报，公司推出支持抗量子算法的产品，已在抗量子密码方向形成系列化产品与解决方案；据2026年12月7日公告，公司关注到近期市场对抗量子密码概念关注度较高，截至目前，公司没有抗量子密码方面的收入。 2、据2026年9月23日互动易，公司是国内领先的商用密码核心技术提供商与网络安全综合解决方案服务商，聚焦政务、军工、能源、金融等关键信息基础设施领域。 3、据2026年11月"
+  },
+  {
+   "code": "000402",
+   "name": "金 融 街",
+   "board": 2,
+   "pct": 10.12,
+   "price": 1.85,
+   "sector": "房地产开",
+   "seal": 0.23,
+   "broken_times": 0,
+   "first_time": "01:25",
+   "reason": "房地产+城市更新+融资担保+北京国资",
+   "days": "2天2板",
+   "info": "1、据2026年12月30日公告，公司为资产负债率70%以下的全资子公司金融街津塔天津置业有限公司债务融资提供担保，担保本金金额不超过0.5亿元，本次担保在股东会和董事会审批额度内发生。 2、据2025年年度报告，公司以房产开发、资产经营、城市更新、文化旅游为四大核心业务，2025年实现销售签约额约72.5亿元。 3、据2026年11月12日互动易，公司为国有控股上市公司，实际控制人为北京市西城区"
+  },
+  {
+   "code": "605255",
+   "name": "天普股份",
+   "board": 2,
+   "pct": 10.0,
+   "price": 29.81,
+   "sector": "汽车零部",
+   "seal": 0.03,
+   "broken_times": 1,
+   "first_time": "06:51",
+   "reason": "超跌修复+澄清无人工智能业务+汽车胶管",
+   "days": "2天2板"
+  },
+  {
+   "code": "603906",
+   "name": "龙蟠科技",
+   "board": 1,
+   "pct": 10.0,
+   "price": 17.05,
+   "sector": "电池",
+   "seal": 1.32,
+   "broken_times": 0,
+   "first_time": "03:11",
+   "reason": "磷酸铁锂+固态电池+产能满负荷",
+   "days": "4天2板",
+   "info": "行业原因： 据新华社12月29日消息，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；同时支持个人消费者新购新能源乘用车、新能源皮卡车。 公司原因： 1、据2026年12月21日龙蟠科技官微，公司旗下锂源科技荣获宁德时代2026“海外拓域奖”，印尼锂源基地3万吨磷酸"
+  },
+  {
+   "code": "600850",
+   "name": "电科数字",
+   "board": 1,
+   "pct": 9.99,
+   "price": 16.95,
+   "sector": "IT服务Ⅱ",
+   "seal": 1.07,
+   "broken_times": 0,
+   "first_time": "01:31",
+   "reason": "网络安全+AI创新成果+数字新基建",
+   "days": "首板",
+   "info": "1、据2026年12月29日官微，全资子公司华讯网络12月25日举行创新成果发布会，发布三项AI创新成果，将专业应用底座、企业知识工程、安全可信治理确立为软件业务三大核心方向。 2、据2026年1月21日互动易，华讯网络聚焦网、云、安全、数据、AI等数字技术，面向金融、制造、党政与公共服务、运营商和互联网等重点行业客户，提供安全可信的数字化产品、解决方案与服务。 3、据2026年8月26日半年度报"
+  },
+  {
+   "code": "603026",
+   "name": "石大胜华",
+   "board": 1,
+   "pct": 10.01,
+   "price": 48.35,
+   "sector": "电池",
+   "seal": 0.81,
+   "broken_times": 0,
+   "first_time": "03:24",
+   "reason": "电解液+碳酸酯溶剂+锂电供需修复",
+   "days": "3天2板",
+   "info": "行业原因： 据新华社12月29日消息，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；同时支持个人消费者新购新能源乘用车、新能源皮卡车。 公司原因： 1、据2026年12月28日证券时报报道，锂电产业链供需格局持续改善，电解液等环节厂商适时向下游传导价格，公司主营锂"
+  },
+  {
+   "code": "001257",
+   "name": "盛龙股份",
+   "board": 1,
+   "pct": 9.99,
+   "price": 18.93,
+   "sector": "小金属",
+   "seal": 0.77,
+   "broken_times": 0,
+   "first_time": "05:10",
+   "reason": "钼精矿+钼铁+国企改革",
    "days": "首板"
   },
   {
-   "code": "002912",
-   "name": "中新赛克",
+   "code": "600241",
+   "name": "时代万恒",
    "board": 1,
-   "pct": 10.0,
-   "price": 25.85,
-   "sector": "计算机设",
-   "seal": 1.98,
-   "broken_times": 0,
-   "first_time": "01:25",
-   "reason": "AI安全+网络安全+深圳国资",
-   "days": "首板",
-   "info": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月15日投资者关系活动记录表，公司AI安全产品聚焦“管不住、审不清、防不住、看不见”四大治理痛点，构建“资源管理—全面审计—数据安全”闭环架构，具备"
-  },
-  {
-   "code": "002583",
-   "name": "海能达",
-   "board": 1,
-   "pct": 9.96,
-   "price": 9.94,
-   "sector": "通信设备",
-   "seal": 1.94,
-   "broken_times": 0,
-   "first_time": "01:30",
-   "reason": "量子科技+应急通信+AI专网+机器人",
-   "days": "首板",
-   "info": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月16日海能达官微，2026年全国应急通信比武交流活动中，公司应急通信设备被超过九成参赛队伍选用，两个重点实战科目前三名队伍全部采用其设备，完成前突"
-  },
-  {
-   "code": "000066",
-   "name": "中国长城",
-   "board": 1,
-   "pct": 9.99,
-   "price": 13.32,
-   "sector": "计算机设",
-   "seal": 1.68,
+   "pct": 9.94,
+   "price": 7.63,
+   "sector": "电池",
+   "seal": 0.75,
    "broken_times": 1,
-   "first_time": "03:12",
-   "reason": "国产CPU+飞腾参股+信息安全+太空算力",
-   "days": "首板",
-   "info": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、国产CPU领域领军企业飞腾公司是中国长城的参股企业，公司持有飞腾公司28.035%股份。据2026年11月26日互动易，公司聚焦自主智算产业，加速推动服务器、计算芯"
+   "first_time": "01:34",
+   "reason": "锂电池+镍氢电池+辽宁国资",
+   "days": "3天2板",
+   "info": "行业原因： 据新华社12月29日消息，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；同时支持个人消费者新购新能源乘用车、新能源皮卡车。 公司原因： 1、据2026年4月9日年度报告，公司主营新能源电池研发生产销售，产品包括锂离子电池、镍氢电池及组合产品。 2、据2"
   },
   {
-   "code": "002072",
-   "name": "凯瑞德",
+   "code": "002221",
+   "name": "东华能源",
    "board": 1,
-   "pct": 9.96,
-   "price": 5.19,
-   "sector": "贸易Ⅱ",
-   "seal": 1.46,
-   "broken_times": 1,
-   "first_time": "02:49",
-   "reason": "高管增持+煤炭贸易+控股金矿+宇航存储",
-   "days": "首板",
-   "info": "1、据2026年12月28日公告，公司董事长、总经理纪晓文基于对公司未来持续稳定发展的信心和对公司长期投资价值的认可，计划自公告披露之日起1个月内增持公司股份14万股，本次增持不设价格区间，资金来源为自有资金；此前其已于12月25日增持6万股。 2、据2026年8月25日半年报，公司主营矿产品贸易，聚焦煤炭品类，受益煤炭市场价格回暖，矿产品贸易业务毛利率较上年同期有所改善，经营亏损同比收窄。 3、"
+   "pct": 10.07,
+   "price": 2.95,
+   "sector": "炼化及贸",
+   "seal": 0.68,
+   "broken_times": 0,
+   "first_time": "05:04",
+   "reason": "担保逾期化解+碳纤维+PDH+LPG",
+   "days": "首板"
   }
  ],
  "reason_news": {
   "groups": [
    {
-    "name": "网络安全",
-    "count": 13,
+    "name": "中字头",
+    "count": 6,
     "stocks": [
-     "天融信",
-     "通鼎互联",
-     "中新赛克",
-     "星网锐捷",
-     "普联软件",
-     "航天信息",
-     "恒为科技",
-     "中科金财",
-     "奇安信-U",
-     "深桑达Ａ",
-     "云涌科技",
-     "永信至诚",
-     "声迅股份"
+     "中铝国际",
+     "中国海诚",
+     "中国一重",
+     "中成股份",
+     "中铁装配",
+     "中南股份"
     ],
     "support": {
-     "n": 13,
-     "max_board": 4,
-     "seal": 11.7,
-     "board": "网络安全",
-     "pct": 5.54,
-     "net": 65.68,
-     "up": 121,
-     "down": 8,
+     "n": 6,
+     "max_board": 1,
+     "seal": 1.28,
+     "board": "中字头",
+     "pct": 2.09,
+     "net": 18.72,
+     "up": 82,
+     "down": 17,
      "n_up": null,
      "cont": null,
      "high": "",
-     "leader": "中新赛克",
+     "leader": "中铝国际",
      "signal": "共振"
     },
     "logic": "",
     "signal": "共振",
     "driver": {
-     "name": "天融信",
-     "text": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月26日股票交易异常波动公告，公司注意到近期后量子密码相关报道引发市场大量关注和讨论，公司在密码安全领域已布局量子通信应用、后量子密码的研究和导入两"
+     "name": "中铝国际",
+     "text": "行业原因： 消息面上，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。 公司原因： 1、据2026年12月30日公告，公司第五届董事会第十四次会议审议批准全资子公司六冶以非公开协议方式收购九冶建设19.88%股权。 2、据2026年12"
     },
     "news": [
      {
-      "id": "5308337",
-      "time": "2026-12-29 12:26:13",
-      "text": "【渣打银行新加坡：数字银行服务已恢复，此前服务中断与网络安全无关】12月28日，渣打银行新加坡、中国香港和马来西亚的网上银行服务出现中断。渣打银行新加坡随后表示，“我们正遇到技术故障，影响了部分银行的服务访问”。渣打银行新加坡最新发布的声明显示，所有的数字银行服务均已恢复，截至目前的调查发现，该问题与网络安全无关。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfumfn5720075.d.html",
-      "themes": [],
-      "kind": "催化"
+      "id": "5309943",
+      "time": "2026-12-30 09:36:25",
+      "text": "【中字头概念异动拉升 中铝国际直线涨停】早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5179255.d.html",
+      "themes": [
+       "中铝国际",
+       "中铁装配",
+       "中纺标",
+       "中成股份",
+       "中国交建",
+       "中国海诚"
+      ],
+      "kind": "盘面"
      },
      {
-      "id": "5308143",
-      "time": "2026-12-29 11:04:00",
-      "text": "【网络安全概念持续走高 飞天诚信等十余股涨停】网络安全概念盘中持续走高，志晟信息触及30cm涨停，飞天诚信、云涌科技、奇安信、普联软件20cm涨停，永信至诚、绿盟科技、浩瀚深度、初灵信息等多股涨超10%。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfumfq1279182.d.html",
+      "id": "5309953",
+      "time": "2026-12-30 09:40:08",
+      "text": "【建筑板块走强 广田集团等多股涨停】建筑板块走强，广田集团、中铝国际、中国海诚涨停，腾达建设、日上集团、中国交建等拉升。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqes1390414.d.html",
       "themes": [
-       "飞天诚信",
-       "志晟信息",
-       "云涌科技",
-       "奇安信",
-       "普联软件",
-       "永信至诚"
+       "广田集团",
+       "中铝国际",
+       "中国海诚",
+       "腾达建设",
+       "日上集团",
+       "中国交建"
       ],
       "kind": "盘面"
      }
     ]
    },
    {
-    "name": "人形机器人",
+    "name": "网络安全",
     "count": 6,
     "stocks": [
-     "日发精机",
-     "福达股份",
-     "宁波华翔",
-     "金帝股份",
-     "征和工业",
-     "星网宇达"
+     "中新赛克",
+     "启明星辰",
+     "电科数字",
+     "中安科",
+     "国安股份",
+     "科安达"
     ],
     "support": {
      "n": 6,
      "max_board": 2,
-     "seal": 2.66,
-     "board": "人形机器人",
-     "pct": 1.44,
-     "net": 18.0,
-     "up": 256,
-     "down": 88,
+     "seal": 6.63,
+     "board": "网络安全",
+     "pct": -0.78,
+     "net": -2.4,
+     "up": 47,
+     "down": 80,
      "n_up": null,
      "cont": null,
      "high": "",
-     "leader": "宁波华翔",
-     "signal": "共振"
-    },
-    "logic": "产业趋势叠加事件催化，资金抱团",
-    "signal": "共振",
-    "driver": {
-     "name": "福达股份",
-     "text": "行业原因： 1、据上海证券报报道，近半年来人形机器人和AI需求快速增长，包括谐波减速器在内的自动化供应链货期和价格较为紧张，谐波减速器已涨价。 2、开源证券12月27日研报指出，高端谐波减速器产能持续趋紧，新签订单价格普遍上调约两成。 公司原因： 1、据2026年12月12日可转债审核问询函回复修订稿，公司精密齿轮减速器下游覆盖人形机器人、四足机器人等关节传动领域，目标客户包括中坚智氪、程天科技、"
-    },
-    "news": [
-     {
-      "id": "5307717",
-      "time": "2026-12-29 09:39:11",
-      "text": "【军工装备板块短线拉升，星网宇达涨停】军工装备板块短线拉升，星网宇达涨停，立航科技、新兴装备、隆达股份、恒宇信通、天秦装备等纷纷走高。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5703814.d.html",
-      "themes": [
-       "星网宇达",
-       "立航科技",
-       "新兴装备",
-       "隆达股份",
-       "恒宇信通",
-       "天秦装备"
-      ],
-      "kind": "盘面"
-     },
-     {
-      "id": "5307761",
-      "time": "2026-12-29 09:47:56",
-      "text": "【减速器板块短线拉升，光洋股份涨停】减速器板块短线拉升，光洋股份涨停，宁波华翔、精锻科技、多利科技、飞亚达、宁波东力等纷纷走高。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexm4811360.d.html",
-      "themes": [
-       "光洋股份",
-       "宁波华翔",
-       "精锻科技",
-       "多利科技",
-       "飞亚达",
-       "宁波东力"
-      ],
-      "kind": "盘面"
-     }
-    ]
-   },
-   {
-    "name": "机器人",
-    "count": 6,
-    "stocks": [
-     "兰石重装",
-     "海能达",
-     "英洛华",
-     "南方精工",
-     "国机通用",
-     "日上集团"
-    ],
-    "support": {
-     "n": 6,
-     "max_board": 2,
-     "seal": 4.13,
-     "board": "虚拟机器人",
-     "pct": 2.65,
-     "net": -3.53,
-     "up": 10,
-     "down": 3,
-     "n_up": null,
-     "cont": null,
-     "high": "",
-     "leader": "ST科蓝",
+     "leader": "中新赛克",
      "signal": "分歧"
     },
-    "logic": "产业趋势叠加事件催化，资金抱团",
+    "logic": "",
     "signal": "分歧",
     "driver": {
-     "name": "海能达",
-     "text": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月16日海能达官微，2026年全国应急通信比武交流活动中，公司应急通信设备被超过九成参赛队伍选用，两个重点实战科目前三名队伍全部采用其设备，完成前突"
+     "name": "中新赛克",
+     "text": "1、据2026年12月30日股票交易异常波动公告，公司围绕“AI赋能安全”与“AI应用安全”构建以小赛安全智脑、星河AI安全管家和AI治理网关为核心的产品矩阵，已在多个行业落地；该类产品收入占整体营收比例预计不超过2%。 2、据2026年3月18日年度报告，公司数据与网络安全产品深度融合GenAI技术，迭代优化小赛安全智脑。 3、据2026年3月23日投资者关系管理信息，公司为深圳市国有控股企业，"
     },
     "news": [
      {
-      "id": "5307503",
-      "time": "2026-12-29 08:05:15",
-      "text": "【橡鹿机器人获数亿元新融资，年内融资额超1亿美元】记者获悉，烹饪机器人龙头北京橡鹿科技有限公司（简称：橡鹿机器人）目前已接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。今年4月，橡鹿机器人宣布完成3亿元新融资，获得源码资本、IDG资本、腾讯、京东、亦庄国投、琥珀资本、九安资本、海棠基金等多家知名投资机构及产业资本投资。这意味着，橡鹿机器人近期完成的新一轮融资，额度或超4亿元人民币。公开资料显示，橡鹿机器人成立于2021年，是一家服务领域的机器人公司，目前公司炒菜机器人已覆盖中国",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9905557.d.html",
+      "id": "5309932",
+      "time": "2026-12-30 09:34:19",
+      "text": "【网络安全板块延续活跃】网络安全板块延续活跃，吉大正元、中新赛克2连板，榕基软件、电科数字涨停，浩瀚深度、三未信安涨超10%，启明星辰、中安科、亚信集团、三六零、山石网科跟涨。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwq5307371.d.html",
       "themes": [
-       "机器人"
+       "吉大正元",
+       "中新赛克",
+       "榕基软件",
+       "电科数字",
+       "浩瀚深度",
+       "三未信安"
       ],
-      "kind": "催化"
+      "kind": "盘面"
      },
      {
-      "id": "5307518",
-      "time": "2026-12-29 08:20:19",
-      "text": "【独家丨橡鹿机器人获数亿元新融资，年内融资额超1亿美元 】新浪科技独家获悉，烹饪机器人龙头北京橡鹿科技有限公司（简称：橡鹿机器人）目前已接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。 今年4月，橡鹿机器人宣布完成3亿元新融资，获得源码资本、IDG资本、腾讯、京东、亦庄国投、琥珀资本、九安资本、海棠基金等多家知名投资机构及产业资本投资。这意味着，橡鹿机器人近期完成的新一轮融资，额度或超4亿元人民币。公开资料显示，橡鹿机器人成立于2021年，是一家服务领域的机器人公司，目前公司炒",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9916503.d.html",
+      "id": "5310040",
+      "time": "2026-12-30 09:55:30",
+      "text": "网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、榕基软件、中安科等多股涨停，三未信安、山石网科、浩瀚深度涨超10%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5199503.d.html",
       "themes": [
-       "机器人"
+       "天融信",
+       "吉大正元",
+       "中新赛克",
+       "启明星辰",
+       "电科数字",
+       "榕基软件"
       ],
-      "kind": "催化"
+      "kind": "盘面"
      }
     ]
    },
    {
-    "name": "AI安全",
+    "name": "固态电池",
     "count": 5,
     "stocks": [
-     "天融信",
-     "启明星辰",
-     "中新赛克",
-     "奇安信-U",
-     "永信至诚"
+     "龙蟠科技",
+     "鼎胜新材",
+     "海科新源",
+     "丰元股份",
+     "滨海能源"
     ],
     "support": {
      "n": 5,
-     "max_board": 4,
-     "seal": 8.57,
-     "board": "",
-     "pct": null,
-     "net": null,
-     "up": null,
-     "down": null,
+     "max_board": 1,
+     "seal": 3.05,
+     "board": "固态电池",
+     "pct": -0.33,
+     "net": 32.92,
+     "up": 100,
+     "down": 131,
      "n_up": null,
      "cont": null,
      "high": "",
-     "leader": "",
-     "signal": ""
+     "leader": "鼎胜新材",
+     "signal": "分歧"
     },
-    "logic": "产业趋势叠加事件催化，资金抱团",
-    "signal": "",
+    "logic": "",
+    "signal": "分歧",
     "driver": {
-     "name": "天融信",
-     "text": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月26日股票交易异常波动公告，公司注意到近期后量子密码相关报道引发市场大量关注和讨论，公司在密码安全领域已布局量子通信应用、后量子密码的研究和导入两"
+     "name": "龙蟠科技",
+     "text": "行业原因： 据新华社12月29日消息，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；同时支持个人消费者新购新能源乘用车、新能源皮卡车。 公司原因： 1、据2026年12月21日龙蟠科技官微，公司旗下锂源科技荣获宁德时代2026“海外拓域奖”，印尼锂源基地3万吨磷酸"
     },
     "news": [
      {
-      "id": "5307692",
-      "time": "2026-12-29 09:33:27",
-      "text": "【网络安全概念反复活跃 中新赛克等多股涨停】网络安全概念反复活跃，中新赛克、东方中科、海能达涨停，启明星辰、奇安信、浩瀚深度、天融信等跟涨。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexm4794539.d.html",
+      "id": "5309704",
+      "time": "2026-12-30 07:46:02",
+      "text": "【固态电池产业近期利好频现 17只概念股未来两年业绩有望高增长】固态电池产业近期利好频现。近期丰田披露全固态电池最新进展：项目已进入生产筹备和产线工艺搭建阶段，量产目标窗口锁定2027年至2028年，计划在此期间实现首次商业化装车。宁德时代也传出大消息，公司250MWh新型电池研发项目已于近期取得环评批复，项目投资约2.61亿元。数据宝统计，3家以上机构评级个股中，有17只固态电池概念股机构一致预测2027年、2028年净利增速均超20%，德福科技、容百科技、诺德股份等未来两年净利增速预期均超30%。17只高增长潜",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiws0847161.d.html",
       "themes": [
-       "中新赛克",
-       "东方中科",
-       "海能达",
-       "启明星辰",
-       "奇安信",
-       "浩瀚深度"
+       "宁德时代",
+       "德福科技",
+       "容百科技",
+       "诺德股份",
+       "比亚迪",
+       "亿纬锂能"
       ],
-      "kind": "盘面"
+      "kind": "催化"
      },
      {
-      "id": "5307676",
-      "time": "2026-12-29 09:31:57",
-      "text": "【数字货币板块大幅拉升，神思电子涨超10%】数字货币板块大幅拉升，神思电子涨超10%，奇安信、国芯科技、启明星辰、恒宝股份、天融信跟涨。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5694777.d.html",
+      "id": "5310413",
+      "time": "2026-12-30 11:13:41",
+      "text": "【固态电池概念再度拉升 龙蟠科技等多股涨停】固态电池概念盘中再度拉升，龙蟠科技走出4天2板，海科新源回封20cm涨停，此前鼎胜新材涨停，科恒股份涨超14%，石大胜华、恩捷股份、华盛锂电、当升科技等多股涨超7%。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqes1479089.d.html",
       "themes": [
-       "神思电子",
-       "奇安信",
-       "国芯科技",
-       "启明星辰",
-       "恒宝股份",
-       "天融信"
+       "龙蟠科技",
+       "海科新源",
+       "鼎胜新材",
+       "科恒股份",
+       "石大胜华",
+       "恩捷股份"
       ],
       "kind": "盘面"
      }
     ]
    },
    {
-    "name": "AI应用",
+    "name": "央企",
     "count": 4,
     "stocks": [
-     "普联软件",
-     "中国科传",
-     "恒为科技",
-     "中科金财"
+     "国安股份",
+     "中铝国际",
+     "中国一重",
+     "中铁装配"
     ],
     "support": {
      "n": 4,
      "max_board": 1,
-     "seal": 2.45,
-     "board": "AI应用",
-     "pct": 2.48,
-     "net": -3.36,
-     "up": 263,
-     "down": 45,
-     "n_up": null,
-     "cont": null,
-     "high": "",
-     "leader": "中新赛克",
+     "seal": 1.29,
+     "board": "央企国企改革",
+     "pct": 0.5306,
+     "net": null,
+     "up": null,
+     "down": null,
+     "n_up": 7,
+     "cont": 0,
+     "high": "首板",
+     "leader": "",
      "signal": "分歧"
     },
-    "logic": "产业趋势叠加事件催化，资金抱团",
+    "logic": "",
     "signal": "分歧",
     "driver": {
-     "name": "普联软件",
-     "text": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月28日上海证券报报道，AI成黑客攻击利器，网络安全刚需价值重估；据2026年12月8日互动易，公司技术平台、产品及方案均具自主知识产权，具备全面支"
+     "name": "国安股份",
+     "text": "1、据2026年12月29日媒体报道，黑客借AI工具攻击银企直连账户引发网络安全关注；据2025年1月16日互动易，子公司鸿联九五为企业提供一站式审核服务体系，涵盖文本、图片、视频、音频及人工智能审核。 2、据2026年8月27日半年度报告，公司紧抓生成式AI产业落地机遇，持续扩大内容审核与数据标注业务规模，深化AI与主营业务融合，打造数智客服、数智人力、数智培训、数智职场、数智员工产品矩阵。 3"
+    },
+    "news": []
+   },
+   {
+    "name": "AI安全",
+    "count": 2,
+    "stocks": [
+     "中新赛克",
+     "启明星辰"
+    ],
+    "support": {
+     "n": 2,
+     "max_board": 2,
+     "seal": 4.13,
+     "board": "",
+     "pct": null,
+     "net": null,
+     "up": null,
+     "down": null,
+     "n_up": null,
+     "cont": null,
+     "high": "",
+     "leader": "",
+     "signal": ""
+    },
+    "logic": "产业趋势叠加事件催化，资金抱团",
+    "signal": "",
+    "driver": {
+     "name": "中新赛克",
+     "text": "1、据2026年12月30日股票交易异常波动公告，公司围绕“AI赋能安全”与“AI应用安全”构建以小赛安全智脑、星河AI安全管家和AI治理网关为核心的产品矩阵，已在多个行业落地；该类产品收入占整体营收比例预计不超过2%。 2、据2026年3月18日年度报告，公司数据与网络安全产品深度融合GenAI技术，迭代优化小赛安全智脑。 3、据2026年3月23日投资者关系管理信息，公司为深圳市国有控股企业，"
+    },
+    "news": []
+   },
+   {
+    "name": "AI算力",
+    "count": 2,
+    "stocks": [
+     "中安科",
+     "法狮龙"
+    ],
+    "support": {
+     "n": 2,
+     "max_board": 1,
+     "seal": 1.02,
+     "board": "",
+     "pct": null,
+     "net": null,
+     "up": null,
+     "down": null,
+     "n_up": null,
+     "cont": null,
+     "high": "",
+     "leader": "",
+     "signal": ""
+    },
+    "logic": "产业趋势叠加事件催化，资金抱团",
+    "signal": "",
+    "driver": {
+     "name": "中安科",
+     "text": "1、据2026年6月4日公告，子公司中标宜兴市人工智能算力中心设备采购及运营项目，中标金额2.53亿元，计划分两期建设总算力1000P的算力中心。 2、据2026年12月25日公告，控股股东中恒汇志自愿将所持211,966,251股限售流通股锁定期延长至2027年12月31日。 3、据2026年8月27日半年度报告，公司形成境内外安保、安防完整产业链，境外拥有安保人员9000余名。 4、据2023"
+    },
+    "news": []
+   },
+   {
+    "name": "国企改革",
+    "count": 2,
+    "stocks": [
+     "盛龙股份",
+     "中南股份"
+    ],
+    "support": {
+     "n": 2,
+     "max_board": 1,
+     "seal": 0.79,
+     "board": "央国企改革",
+     "pct": -0.43,
+     "net": 16.58,
+     "up": 645,
+     "down": 760,
+     "n_up": null,
+     "cont": null,
+     "high": "",
+     "leader": "金 融 街",
+     "signal": "分歧"
+    },
+    "logic": "国资整合预期，资产效率提升",
+    "signal": "分歧",
+    "driver": {
+     "name": "中南股份",
+     "text": "行业原因： 消息面上，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。 公司原因： 1、公司为中字头股票，公司实控人为国资委或中央国有企业或中央国家机关。 2、据2026年半年报，公司主营范围包括制造、加工、销售钢铁冶金产品、金属制品、"
     },
     "news": [
      {
-      "id": "5307984",
-      "time": "2026-12-29 10:30:10",
-      "text": "【算力租赁板块短线拉升，恒为科技、中科金财涨停】算力租赁板块短线拉升，证通电子、恒为科技、中科金财涨停，宝兰德、深信服、启明信息、天阳科技、旋极信息跟涨。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexm4849301.d.html",
+      "id": "5310559",
+      "time": "2026-12-30 13:15:13",
+      "text": "【小金属板块短线拉升，盛龙股份涨停】小金属板块短线拉升，盛龙股份涨停，金天钛业、宝钛股份、宝武镁业、厦门钨业、章源钨业等纷纷走高。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunk5229999.d.html",
       "themes": [
-       "恒为科技",
-       "中科金财",
-       "证通电子",
-       "宝兰德",
-       "深信服",
-       "启明信息"
+       "盛龙股份",
+       "金天钛业",
+       "宝钛股份",
+       "宝武镁业",
+       "厦门钨业",
+       "章源钨业"
+      ],
+      "kind": "盘面"
+     }
+    ]
+   },
+   {
+    "name": "深圳国资",
+    "count": 2,
+    "stocks": [
+     "中新赛克",
+     "广田集团"
+    ],
+    "support": {
+     "n": 2,
+     "max_board": 2,
+     "seal": 3.24,
+     "board": "",
+     "pct": null,
+     "net": null,
+     "up": null,
+     "down": null,
+     "n_up": null,
+     "cont": null,
+     "high": "",
+     "leader": "",
+     "signal": ""
+    },
+    "logic": "国资整合预期，资产效率提升",
+    "signal": "",
+    "driver": {
+     "name": "中新赛克",
+     "text": "1、据2026年12月30日股票交易异常波动公告，公司围绕“AI赋能安全”与“AI应用安全”构建以小赛安全智脑、星河AI安全管家和AI治理网关为核心的产品矩阵，已在多个行业落地；该类产品收入占整体营收比例预计不超过2%。 2、据2026年3月18日年度报告，公司数据与网络安全产品深度融合GenAI技术，迭代优化小赛安全智脑。 3、据2026年3月23日投资者关系管理信息，公司为深圳市国有控股企业，"
+    },
+    "news": []
+   },
+   {
+    "name": "磷酸铁锂",
+    "count": 2,
+    "stocks": [
+     "龙蟠科技",
+     "丰元股份"
+    ],
+    "support": {
+     "n": 2,
+     "max_board": 1,
+     "seal": 1.58,
+     "board": "",
+     "pct": null,
+     "net": null,
+     "up": null,
+     "down": null,
+     "n_up": null,
+     "cont": null,
+     "high": "",
+     "leader": "",
+     "signal": ""
+    },
+    "logic": "",
+    "signal": "",
+    "driver": {
+     "name": "龙蟠科技",
+     "text": "行业原因： 据新华社12月29日消息，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。通知明确，支持个人消费者报废或置换本人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；同时支持个人消费者新购新能源乘用车、新能源皮卡车。 公司原因： 1、据2026年12月21日龙蟠科技官微，公司旗下锂源科技荣获宁德时代2026“海外拓域奖”，印尼锂源基地3万吨磷酸"
+    },
+    "news": [
+     {
+      "id": "5310424",
+      "time": "2026-12-30 11:17:22",
+      "text": "钠离子电池板块短线拉升，龙蟠科技、丰元股份涨停，海科新源、鼎胜新材此前封板, 科恒股份涨超10%，蔚蓝锂芯、恩捷股份、万润新能、容百科技、湘潭电化等跟涨。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqes1482305.d.html",
+      "themes": [
+       "龙蟠科技",
+       "丰元股份",
+       "海科新源",
+       "鼎胜新材",
+       "科恒股份",
+       "蔚蓝锂芯"
       ],
       "kind": "盘面"
      },
      {
-      "id": "5307973",
-      "time": "2026-12-29 10:21:14",
-      "text": "【华为算力概念震荡反弹 证通电子涨停】华为算力概念盘中震荡反弹，证通电子涨停，卡莱特、恒为科技、银信科技、荣联科技、慧博云通等跟涨。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5744846.d.html",
+      "id": "5310563",
+      "time": "2026-12-30 13:20:14",
+      "text": "【电池板块再度走高，恩捷股份涨停】电池板块再度走高，恩捷股份涨停，丰元股份、时代万恒、石大胜华此前封板，科恒股份、华盛锂电涨超10%，博力威、天华新能、德新科技、芳源股份、领湃科技等跟涨。",
+      "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunk5232221.d.html",
       "themes": [
-       "证通电子",
-       "卡莱特",
-       "恒为科技",
-       "银信科技",
-       "荣联科技",
-       "慧博云通"
+       "恩捷股份",
+       "丰元股份",
+       "时代万恒",
+       "石大胜华",
+       "科恒股份",
+       "华盛锂电"
       ],
       "kind": "盘面"
      }
     ]
    },
    {
-    "name": "可控核聚变",
-    "count": 2,
+    "name": "AI创新成果",
+    "count": 1,
     "stocks": [
-     "国机通用",
-     "王子新材"
+     "电科数字"
     ],
     "support": {
-     "n": 2,
+     "n": 1,
      "max_board": 1,
-     "seal": 0.65,
-     "board": "可控核聚变",
-     "pct": 1.28,
-     "net": 0.48,
-     "up": 62,
-     "down": 27,
-     "n_up": null,
-     "cont": null,
-     "high": "",
-     "leader": "兰石重装",
-     "signal": "共振"
-    },
-    "logic": "",
-    "signal": "共振",
-    "driver": {
-     "name": "国机通用",
-     "text": "1、据2026年12月24日投资者关系活动记录表，公司是聚变产业联盟理事单位，参与联盟相关学术交流活动，目前尚无聚变直接相关项目，仅在温控和测量方面做了个别细分领域的尝试。 2、据2025年4月10日公告，公司针对散货船人工清洗方式安全隐患大、环保性差、费用高等问题，研发出高效安全的水射流清洗机器人，经过多次实船测试，可显著提高清洗效率和质量，降低作业风险和成本。 3、据2026年12月24日投资"
-    },
-    "news": [
-     {
-      "id": "5307831",
-      "time": "2026-12-29 09:59:13",
-      "text": "【诺瓦聚变“诺瓦一号”实现首次等离子体点亮，迈入物理实验阶段】12月29日，可控核聚变商业公司诺瓦聚变宣布，其第一代核心验证装置“诺瓦一号”实现首次等离子体点亮。此举标志着诺瓦聚变已完成物理与工程设计、关键部件研制与总装集成，正式进入物理实验阶段，具备开展高参数等离子体实验的能力。诺瓦聚变成立于2025年4月，总部位于上海，是中国首家专注于小型化、分布式可控核聚变技术(FRC-SMR)研发与产业化的企业。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1350819.d.html",
-      "themes": [],
-      "kind": "催化"
-     },
-     {
-      "id": "5307675",
-      "time": "2026-12-29 09:31:51",
-      "text": "【可控核聚变继续走强 兰石重装2连板】早盘可控核聚变继续走强，兰石重装2连板，立航科技、海陆重工、国光电气、哈焊华通、合锻智能等跟涨。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1320767.d.html",
-      "themes": [
-       "兰石重装",
-       "立航科技",
-       "海陆重工",
-       "国光电气",
-       "哈焊华通",
-       "合锻智能"
-      ],
-      "kind": "盘面"
-     }
-    ]
-   },
-   {
-    "name": "商用密码",
-    "count": 2,
-    "stocks": [
-     "航天信息",
-     "吉大正元"
-    ],
-    "support": {
-     "n": 2,
-     "max_board": 1,
-     "seal": 1.23,
+     "seal": 1.07,
      "board": "",
      "pct": null,
      "net": null,
@@ -1318,462 +1385,319 @@
      "leader": "",
      "signal": ""
     },
-    "logic": "",
+    "logic": "产业趋势叠加事件催化，资金抱团",
     "signal": "",
     "driver": {
-     "name": "航天信息",
-     "text": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年11月30日互动易，公司形成覆盖密码硬件、密码平台、密码应用的全栈产品体系，相关产品已在政务、税务、公安、教育、医疗等领域广泛应用。 2、据2026年1"
+     "name": "电科数字",
+     "text": "1、据2026年12月29日官微，全资子公司华讯网络12月25日举行创新成果发布会，发布三项AI创新成果，将专业应用底座、企业知识工程、安全可信治理确立为软件业务三大核心方向。 2、据2026年1月21日互动易，华讯网络聚焦网、云、安全、数据、AI等数字技术，面向金融、制造、党政与公共服务、运营商和互联网等重点行业客户，提供安全可信的数字化产品、解决方案与服务。 3、据2026年8月26日半年度报"
     },
     "news": []
-   },
-   {
-    "name": "抗量子密码",
-    "count": 2,
-    "stocks": [
-     "吉大正元",
-     "盛邦安全"
-    ],
-    "support": {
-     "n": 2,
-     "max_board": 1,
-     "seal": 0.62,
-     "board": "",
-     "pct": null,
-     "net": null,
-     "up": null,
-     "down": null,
-     "n_up": null,
-     "cont": null,
-     "high": "",
-     "leader": "",
-     "signal": ""
-    },
-    "logic": "",
-    "signal": "",
-    "driver": {
-     "name": "吉大正元",
-     "text": "行业原因： 据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。这是自2026年9月末全球金融系统遭遇AI辅助攻击潮以来，中国大陆首个相关案例。 公司原因： 1、据2026年8月26日半年报，公司推出支持抗量子算法的产品，已在抗量子密码方向形成系列化产品与解决方案；据2026年12月7日公告，公司关注到近期市场对抗量子密码概念关注度较高，截至目前，"
-    },
-    "news": []
-   },
-   {
-    "name": "数据安全",
-    "count": 2,
-    "stocks": [
-     "启明星辰",
-     "吉大正元"
-    ],
-    "support": {
-     "n": 2,
-     "max_board": 1,
-     "seal": 3.12,
-     "board": "数据安全",
-     "pct": 5.99,
-     "net": 44.48,
-     "up": 73,
-     "down": 2,
-     "n_up": null,
-     "cont": null,
-     "high": "",
-     "leader": "中新赛克",
-     "signal": "共振"
-    },
-    "logic": "",
-    "signal": "共振",
-    "driver": {
-     "name": "启明星辰",
-     "text": "行业原因： 1、据财闻12月29日援引报道称，工行、农行和建行拟将2027年网络安全支出提高约10%至15%。 2、据财新12月26日报道，多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口结算账户遭入侵。 公司原因： 1、据2026年12月2日官微，公司E-AIDR通过中国信通院首批智能体行为安全护栏能力评估，获评最高等级卓越级；据2026年11月30日互动易，公司已形成大模型应用防"
-    },
-    "news": []
-   },
-   {
-    "name": "股份回购",
-    "count": 2,
-    "stocks": [
-     "惠城环保",
-     "华新精科"
-    ],
-    "support": {
-     "n": 2,
-     "max_board": 1,
-     "seal": 2.4,
-     "board": "",
-     "pct": null,
-     "net": null,
-     "up": null,
-     "down": null,
-     "n_up": null,
-     "cont": null,
-     "high": "",
-     "leader": "",
-     "signal": ""
-    },
-    "logic": "筹码结构改善，估值修复",
-    "signal": "",
-    "driver": {
-     "name": "华新精科",
-     "text": "1、据2026年12月29日公告，公司披露以集中竞价交易方式回购股份的回购报告书，回购资金总额不低于2500万元、不超过5000万元，回购价格不超过36.69元/股，用于股权激励或员工持股计划。 2、据2026年12月23日公告，公司取得中国银行无锡分行出具的《贷款承诺函》，同意为股票回购项目提供不超过3500万元专项贷款，期限3年。 3、据2026年12月15日公告，公司核心产品为精密冲压铁芯，"
-    },
-    "news": [
-     {
-      "id": "5307794",
-      "time": "2026-12-29 09:52:13",
-      "text": "【电机板块短线拉升，华新精科涨停】电机板块短线拉升，华新精科涨停，安乃达、奕帆传动、兆威机电、康平科技、江苏雷利等跟涨。",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexn9870801.d.html",
-      "themes": [
-       "华新精科",
-       "安乃达",
-       "奕帆传动",
-       "兆威机电",
-       "康平科技",
-       "江苏雷利"
-      ],
-      "kind": "盘面"
-     }
-    ]
    }
   ],
   "news": [
    {
-    "id": "5307460",
-    "time": "2026-12-29 07:28:16",
-    "text": "【港股IPO创五年新高 “A+H ”与硬科技双轮驱动】Wind数据显示，截至12月28日收盘，共有135家公司年内成功登陆港交所，同比增长超两成，创下近五年新高。此外，还有12家公司通过聆讯、等待上市。其中，优艾智合机器人、曦华科技、芯天下将于12月30日上市，年末冲刺港股IPO。 多位受访人士告诉记者，2026年，港股IPO规模创近五年新高，主要以“A+H”股以及硬科技为主导，制度与产业共振驱动。预计2027年港股IPO市场将从“融资竞赛”转向“质量竞赛”，供给仍充足但规模回落，AI产业链延伸与优质龙头仍是主线。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9881234.d.html",
-    "themes": [],
-    "kind": "催化"
-   },
-   {
-    "id": "5307490",
-    "time": "2026-12-29 07:51:40",
-    "text": "【优艾智合机器人延迟上市计划，认购款项将于本周三退还】优艾智合机器人12月28日宣布，由于当前市况，已决定延期全球发售及上市，认购款项将于本周三退还。优艾智合原计划全球发售逾3473万股，预计最高募集资金总额约5.6亿港元。股份上周一起招股，上周四截止。公司称，仍致力于在适当时候完成全球发售及上市。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyru1367553.d.html",
-    "themes": [],
-    "kind": "催化"
-   },
-   {
-    "id": "5307503",
-    "time": "2026-12-29 08:05:15",
-    "text": "【橡鹿机器人获数亿元新融资，年内融资额超1亿美元】记者获悉，烹饪机器人龙头北京橡鹿科技有限公司（简称：橡鹿机器人）目前已接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。今年4月，橡鹿机器人宣布完成3亿元新融资，获得源码资本、IDG资本、腾讯、京东、亦庄国投、琥珀资本、九安资本、海棠基金等多家知名投资机构及产业资本投资。这意味着，橡鹿机器人近期完成的新一轮融资，额度或超4亿元人民币。公开资料显示，橡鹿机器人成立于2021年，是一家服务领域的机器人公司，目前公司炒菜机器人已覆盖中国",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9905557.d.html",
+    "id": "5309704",
+    "time": "2026-12-30 07:46:02",
+    "text": "【固态电池产业近期利好频现 17只概念股未来两年业绩有望高增长】固态电池产业近期利好频现。近期丰田披露全固态电池最新进展：项目已进入生产筹备和产线工艺搭建阶段，量产目标窗口锁定2027年至2028年，计划在此期间实现首次商业化装车。宁德时代也传出大消息，公司250MWh新型电池研发项目已于近期取得环评批复，项目投资约2.61亿元。数据宝统计，3家以上机构评级个股中，有17只固态电池概念股机构一致预测2027年、2028年净利增速均超20%，德福科技、容百科技、诺德股份等未来两年净利增速预期均超30%。17只高增长潜",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiws0847161.d.html",
     "themes": [
-     "机器人"
+     "宁德时代",
+     "德福科技",
+     "容百科技",
+     "诺德股份",
+     "比亚迪",
+     "亿纬锂能"
     ],
     "kind": "催化"
    },
    {
-    "id": "5307518",
-    "time": "2026-12-29 08:20:19",
-    "text": "【独家丨橡鹿机器人获数亿元新融资，年内融资额超1亿美元 】新浪科技独家获悉，烹饪机器人龙头北京橡鹿科技有限公司（简称：橡鹿机器人）目前已接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。 今年4月，橡鹿机器人宣布完成3亿元新融资，获得源码资本、IDG资本、腾讯、京东、亦庄国投、琥珀资本、九安资本、海棠基金等多家知名投资机构及产业资本投资。这意味着，橡鹿机器人近期完成的新一轮融资，额度或超4亿元人民币。公开资料显示，橡鹿机器人成立于2021年，是一家服务领域的机器人公司，目前公司炒",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9916503.d.html",
+    "id": "5309932",
+    "time": "2026-12-30 09:34:19",
+    "text": "【网络安全板块延续活跃】网络安全板块延续活跃，吉大正元、中新赛克2连板，榕基软件、电科数字涨停，浩瀚深度、三未信安涨超10%，启明星辰、中安科、亚信集团、三六零、山石网科跟涨。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwq5307371.d.html",
     "themes": [
-     "机器人"
+     "吉大正元",
+     "中新赛克",
+     "榕基软件",
+     "电科数字",
+     "浩瀚深度",
+     "三未信安"
     ],
-    "kind": "催化"
+    "kind": "盘面"
    },
    {
-    "id": "5307725",
-    "time": "2026-12-29 09:40:43",
-    "text": "【橡鹿机器人获数亿元新融资，融资总额超1亿美元】界面新闻获悉，烹饪机器人龙头橡鹿机器人接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5705686.d.html",
+    "id": "5309943",
+    "time": "2026-12-30 09:36:25",
+    "text": "【中字头概念异动拉升 中铝国际直线涨停】早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5179255.d.html",
     "themes": [
-     "机器人"
+     "中铝国际",
+     "中铁装配",
+     "中纺标",
+     "中成股份",
+     "中国交建",
+     "中国海诚"
     ],
-    "kind": "催化"
+    "kind": "盘面"
    },
    {
-    "id": "5307895",
-    "time": "2026-12-29 10:07:29",
-    "text": "【首届智能机器人应用技能大展年度盛典启幕】今天（12月29日），由中央广播电视总台主办的“融合向新 智竞未来——首届智能机器人应用技能大展”年度盛典在四川成都启幕。活动现场，来自全国近60家企业的250余台机器人亮相，覆盖服务、工业、特种等不同领域场景。盛典中，2026年度的“机器人冠军们”将“集体展示技能”，并发布智能机器人产业相关的年度应用成果，举办一系列产业对接活动，持续推动智能机器人在更多场景落地应用。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexn9886124.d.html",
+    "id": "5310040",
+    "time": "2026-12-30 09:55:30",
+    "text": "网络安全概念持续活跃，天融信5连板，吉大正元、中新赛克、启明星辰、电科数字、榕基软件、中安科等多股涨停，三未信安、山石网科、浩瀚深度涨超10%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5199503.d.html",
     "themes": [
-     "机器人"
+     "天融信",
+     "吉大正元",
+     "中新赛克",
+     "启明星辰",
+     "电科数字",
+     "榕基软件"
     ],
-    "kind": "催化"
+    "kind": "盘面"
    },
    {
-    "id": "5307897",
-    "time": "2026-12-29 10:08:18",
-    "text": "【蚂蚁灵波完成60亿元A轮融资，蚂蚁集团持续参投，加速推进机器人“通用大脑”商业化】12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，参投机构超过20家，包括中国电信人工智能基金、汇川产投、蓝思科技、深创投、君联资本、北京机器人基金、春华资本等，蚂蚁集团持续参投。本轮融资资金将主要用于具身原生基础模型研发及商业化落地。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1360189.d.html",
+    "id": "5310130",
+    "time": "2026-12-30 10:12:18",
+    "text": "【固态电池概念局部异动 鼎胜新材涨停】固态电池概念盘中局部异动，鼎胜新材涨停，中仑新材、尚水智能、恩捷股份、科恒股份、宁德时代、新宙邦跟涨。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqes1424879.d.html",
     "themes": [
-     "机器人",
-     "中国电信",
-     "人工智能",
-     "蓝思科技"
+     "鼎胜新材",
+     "中仑新材",
+     "尚水智能",
+     "恩捷股份",
+     "科恒股份",
+     "宁德时代"
     ],
-    "kind": "催化"
+    "kind": "盘面"
    },
    {
-    "id": "5308312",
-    "time": "2026-12-29 11:56:28",
-    "text": "【韩国散户借钱炒机器人股】韩国散户“借钱炒股”的热情再度升温。不过，与此前集中买入三星电子、SK海力士等半导体股不同，近期机器人相关股票成为韩国散户的新宠。据韩国“News1”新闻网站29日报道，韩国金融投资协会28日发布数据显示，截至12月24日，韩国股市融资余额达到26.2865万亿韩元（约合人民币1311.7亿元），较12月2日增加1.7758万亿韩元，增幅达7.2%，连续16个交易日增长。 值得注意的是，韩国散户投资重心发生变化，机器人相关股票正在取代部分半导体股票，成为个人投资者追捧的对象。今年11月，在",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfumfk9849252.d.html",
+    "id": "5310413",
+    "time": "2026-12-30 11:13:41",
+    "text": "【固态电池概念再度拉升 龙蟠科技等多股涨停】固态电池概念盘中再度拉升，龙蟠科技走出4天2板，海科新源回封20cm涨停，此前鼎胜新材涨停，科恒股份涨超14%，石大胜华、恩捷股份、华盛锂电、当升科技等多股涨超7%。",
+    "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqes1479089.d.html",
     "themes": [
-     "机器人",
-     "半导体"
-    ],
-    "kind": "催化"
-   },
-   {
-    "id": "5308356",
-    "time": "2026-12-29 12:51:14",
-    "text": "【橡鹿机器人将获数亿元新融资】 记者今日获悉，烹饪机器人企业橡鹿机器人接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfumfq1361601.d.html",
-    "themes": [
-     "机器人"
-    ],
-    "kind": "催化"
-   },
-   {
-    "id": "5308400",
-    "time": "2026-12-29 13:47:21",
-    "text": "【英监管机构警告勿向AI智能体透露银行账户信息】随着可自主执行任务、协助用户处理日常事务的人工智能（AI）机器人程序日益受到欢迎，英国金融监管机构29日提醒消费者，不要向AI智能体提供银行账户密码或登录信息。英国金融行为监管局29日公布的一项调查结果显示，八分之一受访成年人愿意让AI智能体代为投资100英镑（约合852.7元人民币）的资金，他们不会亲自逐一确认每笔交易。这一调查结果促使金融行为监管局发出警告，在授权AI智能体操作前，使用者需核查自己赋予了它哪些权限。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfurph9787571.d.html",
-    "themes": [
-     "人工智能",
-     "机器人"
-    ],
-    "kind": "催化"
-   },
-   {
-    "id": "5308457",
-    "time": "2026-12-29 14:24:42",
-    "text": "【星源卓镁：目前已进入智元机器人、小鹏机器人等配套体系】近日，星源卓镁（301398.SZ）发布投资者关系活动记录表。其中提到，2026年上半年机器人轻量化零部件实现收入340.60万元，完成从0到1的商业化落地。产品聚焦机器人的关节、机架、壳体等轻量化精密零部件，目前已进入智元机器人、小鹏机器人等配套体系。当前机器人业务体量较小，规模化放量与盈利提升仍存在不确定性，敬请注意投资风险。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfurpn1284939.d.html",
-    "themes": [
-     "星源卓镁",
-     "机器人"
-    ],
-    "kind": "催化"
-   },
-   {
-    "id": "5307675",
-    "time": "2026-12-29 09:31:51",
-    "text": "【可控核聚变继续走强 兰石重装2连板】早盘可控核聚变继续走强，兰石重装2连板，立航科技、海陆重工、国光电气、哈焊华通、合锻智能等跟涨。",
-    "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1320767.d.html",
-    "themes": [
-     "兰石重装",
-     "立航科技",
-     "海陆重工",
-     "国光电气",
-     "哈焊华通",
-     "合锻智能"
+     "龙蟠科技",
+     "海科新源",
+     "鼎胜新材",
+     "科恒股份",
+     "石大胜华",
+     "恩捷股份"
     ],
     "kind": "盘面"
    }
   ],
-  "window": "2026-12-28 15:00 ~ 2026-12-29 15:00"
+  "window": "2026-12-29 15:00 ~ 2026-12-30 15:00"
  },
  "limit_down_list": [
   {
-   "code": "000029",
-   "name": "深深房Ａ",
+   "code": "603270",
+   "name": "金帝股份",
    "pct": -9.99,
-   "sector": "房地产开"
+   "sector": "通用设备"
   },
   {
-   "code": "002314",
-   "name": "南山控股",
-   "pct": -10.07,
-   "sector": "房地产开"
+   "code": "603255",
+   "name": "鼎际得",
+   "pct": -10.01,
+   "sector": "化学制品"
   },
   {
-   "code": "600518",
-   "name": "康美药业",
-   "pct": -9.65,
-   "sector": "中药Ⅱ"
+   "code": "002403",
+   "name": "爱仕达",
+   "pct": -10.03,
+   "sector": "小家电"
   },
   {
-   "code": "603458",
-   "name": "勘设股份",
+   "code": "002005",
+   "name": "德豪润达",
+   "pct": -9.81,
+   "sector": "小家电"
+  },
+  {
+   "code": "003004",
+   "name": "声迅股份",
    "pct": -9.99,
-   "sector": "工程咨询"
+   "sector": "计算机设"
   },
   {
-   "code": "000980",
-   "name": "众泰汽车",
-   "pct": -10.34,
-   "sector": "乘用车"
-  },
-  {
-   "code": "000926",
-   "name": "福星股份",
-   "pct": -8.89,
-   "sector": "房地产开"
-  },
-  {
-   "code": "002269",
-   "name": "美邦服饰",
+   "code": "603261",
+   "name": "立航科技",
    "pct": -10.0,
+   "sector": "航空装备"
+  },
+  {
+   "code": "603122",
+   "name": "合富中国",
+   "pct": -9.97,
+   "sector": "医药商业"
+  },
+  {
+   "code": "002662",
+   "name": "峰璟股份",
+   "pct": -9.8,
+   "sector": "汽车零部"
+  },
+  {
+   "code": "605208",
+   "name": "永茂泰",
+   "pct": -9.99,
+   "sector": "工业金属"
+  },
+  {
+   "code": "003016",
+   "name": "欣贺股份",
+   "pct": -9.97,
    "sector": "服装家纺"
-  },
-  {
-   "code": "000564",
-   "name": "供销大集",
-   "pct": -10.34,
-   "sector": "一般零售"
-  },
-  {
-   "code": "002681",
-   "name": "奋达科技",
-   "pct": -10.05,
-   "sector": "消费电子"
-  },
-  {
-   "code": "002405",
-   "name": "四维图新",
-   "pct": -10.04,
-   "sector": "软件开发"
   }
  ],
  "lhb": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "top_buy": [
    {
-    "code": "000066",
-    "name": "中国长城",
-    "pct": 9.99,
-    "net": 3.9,
-    "buy": 5.7,
-    "sell": 1.79,
+    "code": "002439",
+    "name": "启明星辰",
+    "pct": 10.02,
+    "net": 4.34,
+    "buy": 9.69,
+    "sell": 5.35,
+    "reason": "日换手率达到20%的前5只证券"
+   },
+   {
+    "code": "003029",
+    "name": "吉大正元",
+    "pct": 10.02,
+    "net": 2.61,
+    "buy": 3.61,
+    "sell": 1.0,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+   },
+   {
+    "code": "002812",
+    "name": "恩捷股份",
+    "pct": 10.01,
+    "net": 1.91,
+    "buy": 4.44,
+    "sell": 2.53,
     "reason": "日涨幅偏离值达到7%的前5只证券"
    },
    {
-    "code": "002491",
-    "name": "通鼎互联",
-    "pct": 9.99,
-    "net": 3.49,
-    "buy": 5.69,
-    "sell": 2.19,
-    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-   },
-   {
-    "code": "002212",
-    "name": "天融信",
-    "pct": 9.98,
-    "net": 3.03,
-    "buy": 6.96,
-    "sell": 3.93,
-    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-   },
-   {
-    "code": "000837",
-    "name": "秦川机床",
-    "pct": 9.99,
-    "net": 2.16,
-    "buy": 7.42,
-    "sell": 5.26,
-    "reason": "日振幅值达到15%的前5只证券"
-   },
-   {
-    "code": "300386",
-    "name": "飞天诚信",
-    "pct": 14.78,
-    "net": 1.98,
-    "buy": 2.97,
-    "sell": 1.0,
-    "reason": "日换手率达到30%的前5只证券"
-   },
-   {
-    "code": "002086",
-    "name": "东方海洋",
-    "pct": 6.93,
-    "net": 1.4,
-    "buy": 5.41,
-    "sell": 4.01,
-    "reason": "日换手率达到20%的前5只证券"
-   },
-   {
-    "code": "000888",
-    "name": "峨眉山A",
-    "pct": 10.02,
-    "net": 1.35,
-    "buy": 9.07,
-    "sell": 7.72,
-    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-   },
-   {
-    "code": "002520",
-    "name": "日发精机",
-    "pct": 9.96,
-    "net": 1.34,
-    "buy": 3.38,
-    "sell": 2.04,
-    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-   }
-  ],
-  "top_sell": [
-   {
-    "code": "600376",
-    "name": "首开股份",
-    "pct": -2.3,
-    "net": -0.69,
-    "buy": 1.54,
-    "sell": 2.24,
-    "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%"
-   },
-   {
-    "code": "002681",
-    "name": "奋达科技",
-    "pct": -10.05,
-    "net": -0.63,
-    "buy": 1.29,
-    "sell": 1.92,
-    "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
-   },
-   {
-    "code": "600157",
-    "name": "永泰能源",
-    "pct": -10.38,
-    "net": -0.59,
-    "buy": 0.95,
-    "sell": 1.54,
-    "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证"
-   },
-   {
-    "code": "002104",
-    "name": "恒宝股份",
-    "pct": 2.65,
-    "net": -0.59,
-    "buy": 2.2,
-    "sell": 2.79,
-    "reason": "日换手率达到20%的前5只证券"
-   },
-   {
-    "code": "002045",
-    "name": "国光电器",
-    "pct": -1.32,
-    "net": -0.55,
-    "buy": 1.95,
-    "sell": 2.5,
-    "reason": "日换手率达到20%的前5只证券"
-   },
-   {
-    "code": "000893",
-    "name": "亚钾国际",
-    "pct": -10.01,
-    "net": -0.55,
-    "buy": 2.02,
-    "sell": 2.58,
-    "reason": "日跌幅偏离值达到7%的前5只证券"
+    "code": "300779",
+    "name": "惠城环保",
+    "pct": 20.01,
+    "net": 1.74,
+    "buy": 2.56,
+    "sell": 0.82,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
    },
    {
     "code": "002474",
     "name": "榕基软件",
-    "pct": -0.43,
-    "net": -0.44,
-    "buy": 1.02,
-    "sell": 1.47,
-    "reason": "日振幅值达到15%的前5只证券"
+    "pct": 9.99,
+    "net": 1.66,
+    "buy": 2.37,
+    "sell": 0.71,
+    "reason": "日涨幅偏离值达到7%的前5只证券"
    },
    {
-    "code": "301560",
-    "name": "众捷股份",
-    "pct": 10.39,
-    "net": -0.44,
-    "buy": 1.07,
-    "sell": 1.51,
+    "code": "301292",
+    "name": "海科新源",
+    "pct": 19.99,
+    "net": 1.6,
+    "buy": 2.73,
+    "sell": 1.14,
     "reason": "日换手率达到30%的前5只证券"
+   },
+   {
+    "code": "002378",
+    "name": "章源钨业",
+    "pct": 10.01,
+    "net": 1.53,
+    "buy": 2.47,
+    "sell": 0.94,
+    "reason": "日涨幅偏离值达到7%的前5只证券"
+   },
+   {
+    "code": "000688",
+    "name": "国城矿业",
+    "pct": 9.99,
+    "net": 1.05,
+    "buy": 2.28,
+    "sell": 1.23,
+    "reason": "日涨幅偏离值达到7%的前5只证券"
+   }
+  ],
+  "top_sell": [
+   {
+    "code": "002086",
+    "name": "东方海洋",
+    "pct": -10.01,
+    "net": -2.75,
+    "buy": 2.39,
+    "sell": 5.14,
+    "reason": "日跌幅偏离值达到7%的前5只证券"
+   },
+   {
+    "code": "002212",
+    "name": "天融信",
+    "pct": 1.76,
+    "net": -2.36,
+    "buy": 5.09,
+    "sell": 7.45,
+    "reason": "日换手率达到20%的前5只证券"
+   },
+   {
+    "code": "002520",
+    "name": "日发精机",
+    "pct": -5.05,
+    "net": -1.31,
+    "buy": 1.88,
+    "sell": 3.19,
+    "reason": "日换手率达到20%的前5只证券"
+   },
+   {
+    "code": "605133",
+    "name": "嵘泰股份",
+    "pct": -5.99,
+    "net": -0.56,
+    "buy": 0.92,
+    "sell": 1.48,
+    "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券"
+   },
+   {
+    "code": "002969",
+    "name": "嘉美包装",
+    "pct": -9.96,
+    "net": -0.44,
+    "buy": 1.96,
+    "sell": 2.4,
+    "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+   },
+   {
+    "code": "000721",
+    "name": "西安饮食",
+    "pct": 0.12,
+    "net": -0.38,
+    "buy": 2.33,
+    "sell": 2.72,
+    "reason": "日换手率达到20%的前5只证券"
+   },
+   {
+    "code": "688244",
+    "name": "永信至诚",
+    "pct": -16.62,
+    "net": -0.34,
+    "buy": 0.65,
+    "sell": 0.99,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券"
+   },
+   {
+    "code": "600606",
+    "name": "绿地控股",
+    "pct": -10.45,
+    "net": -0.26,
+    "buy": 0.04,
+    "sell": 0.3,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证"
    }
   ]
  },
@@ -1781,97 +1705,97 @@
   {
    "name": "IF",
    "spot_name": "沪深300",
-   "price": 3856.0,
-   "spot": 3912.01,
-   "basis": -56.0,
-   "basis_pct": -1.43
+   "price": 3905.0,
+   "spot": 3950.52,
+   "basis": -45.5,
+   "basis_pct": -1.15
   },
   {
    "name": "IC",
    "spot_name": "中证500",
-   "price": 6192.4,
-   "spot": 6316.01,
-   "basis": -123.6,
-   "basis_pct": -1.96
+   "price": 6195.0,
+   "spot": 6311.39,
+   "basis": -116.4,
+   "basis_pct": -1.84
   },
   {
    "name": "IM",
    "spot_name": "中证1000",
-   "price": 5825.6,
-   "spot": 5933.72,
-   "basis": -108.1,
-   "basis_pct": -1.82
+   "price": 5781.8,
+   "spot": 5879.39,
+   "basis": -97.6,
+   "basis_pct": -1.66
   }
  ],
  "watchlist": [
   {
    "code": "000066",
    "name": "中国长城",
-   "close": 13.32,
-   "pct": 9.99,
-   "ma5": 12.8,
-   "ma10": 12.97,
-   "ma20": 13.38,
-   "low": 12.05,
-   "high": 13.32,
-   "signal": "强势",
-   "level": "站稳MA5 12.8"
+   "close": 12.98,
+   "pct": -2.55,
+   "ma5": 12.82,
+   "ma10": 12.99,
+   "ma20": 13.39,
+   "low": 12.89,
+   "high": 13.58,
+   "signal": "震荡",
+   "level": "MA5 12.82"
   },
   {
    "code": "000428",
    "name": "华天酒店",
-   "close": 3.31,
-   "pct": 3.44,
-   "ma5": 3.32,
-   "ma10": 3.4,
-   "ma20": 3.48,
-   "low": 3.23,
-   "high": 3.4,
-   "signal": "转弱",
-   "level": "MA5 3.32 下方"
+   "close": 3.17,
+   "pct": -4.23,
+   "ma5": 3.26,
+   "ma10": 3.38,
+   "ma20": 3.47,
+   "low": 3.15,
+   "high": 3.32,
+   "signal": "走弱",
+   "level": "跌破MA5 3.26"
   },
   {
    "code": "603466",
    "name": "风语筑",
-   "close": 12.2,
-   "pct": 0.83,
-   "ma5": 12.75,
-   "ma10": 13.57,
-   "ma20": 14.64,
-   "low": 11.95,
-   "high": 12.3,
-   "signal": "转弱",
-   "level": "MA5 12.75 下方"
+   "close": 11.7,
+   "pct": -4.1,
+   "ma5": 12.39,
+   "ma10": 13.26,
+   "ma20": 14.4,
+   "low": 11.57,
+   "high": 12.72,
+   "signal": "走弱",
+   "level": "跌破MA5 12.39"
   },
   {
    "code": "688795",
    "name": "摩尔线程",
-   "close": 320.82,
-   "pct": 0.22,
-   "ma5": 336.01,
-   "ma10": 334.49,
-   "ma20": 324.97,
-   "low": 307.3,
-   "high": 359.98,
+   "close": 328.68,
+   "pct": 2.45,
+   "ma5": 331.34,
+   "ma10": 334.9,
+   "ma20": 325.25,
+   "low": 316.0,
+   "high": 350.0,
    "signal": "转弱",
-   "level": "MA5 336.01 下方"
+   "level": "MA5 331.34 下方"
   },
   {
    "code": "002371",
    "name": "北方华创",
-   "close": 498.3,
-   "pct": 0.61,
-   "ma5": 502.94,
-   "ma10": 525.53,
-   "ma20": 533.64,
-   "low": 494.0,
-   "high": 510.51,
-   "signal": "转弱",
-   "level": "MA5 502.94 下方"
+   "close": 507.68,
+   "pct": 1.88,
+   "ma5": 501.48,
+   "ma10": 520.75,
+   "ma20": 530.71,
+   "low": 493.14,
+   "high": 512.01,
+   "signal": "强势",
+   "level": "站稳MA5 501.48"
   }
  ],
  "sentiment": {
-  "score": 34.5,
+  "score": 25.9,
   "stage": "修复",
   "flags": [
    "跌停扩散"
@@ -1880,15 +1804,16 @@
  "advice": {
   "position": "3-5成",
   "focus": [
-   "软件开发（+4.1%）",
-   "计算机设备（+3.5%）",
-   "旅游及酒店（+3.3%）",
-   "电子身份证（+5.0%）",
-   "网络安全（+4.9%）"
+   "小金属（+2.1%）",
+   "港口航运（+1.8%）",
+   "保险（+1.5%）",
+   "同花顺中特估100（+1.7%）",
+   "中字头股票（+1.7%）"
   ],
   "risks": [
-   "跌停 15 家，亏钱效应在扩散"
+   "跌停 47 家，亏钱效应在扩散",
+   "连板晋级率仅 13%，接力意愿弱"
   ],
-  "summary": "修复期，做主线低吸：优先选资金流靠前、有产业逻辑的方向，不追后排。 今日资金主攻：软件开发（+4.1%）、计算机设备（+3.5%）、旅游及酒店（+3.3%）。"
+  "summary": "修复期，做主线低吸：优先选资金流靠前、有产业逻辑的方向，不追后排。 今日资金主攻：小金属（+2.1%）、港口航运（+1.8%）、保险（+1.5%）。"
  }
 }
